@@ -1,0 +1,141 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "rewrites": [
+    {
+      "source": "/proyectos/perfiles-docentes/",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/proyectos/perfiles-docentes",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/proyectos/pdf-guardian/",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/proyectos/pdf-guardian",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/proyectos/didoseg-esiste/",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/proyectos/didoseg-esiste",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/proyectos/dashboard-titulaciones/",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/proyectos/dashboard-titulaciones",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/proyectos/indicadores-sigc/",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/proyectos/indicadores-sigc",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/proyectos/auditoria-clima-laboral/",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/proyectos/auditoria-clima-laboral",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/proyectos/control-entrada-datos/",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/proyectos/control-entrada-datos",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/proyectos/consolidacion-profesorado/",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/proyectos/consolidacion-profesorado",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/proyectos/modelo-datos-profesorado/",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/proyectos/modelo-datos-profesorado",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/proyectos/inteligencia-competitiva/",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/proyectos/inteligencia-competitiva",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/proyectos/reporting-encuestas/",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/proyectos/reporting-encuestas",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/proyectos/ranking-universitario/",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/proyectos/ranking-universitario",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/proyectos/dashboard-marketplace/",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/proyectos/dashboard-marketplace",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/proyectos/sql-postgresql/",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/proyectos/sql-postgresql",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/proyectos/consultoria-dynamics/",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/proyectos/consultoria-dynamics",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/proyectos/analisis-sistema-salud/",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/proyectos/analisis-sistema-salud",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/proyectos/modelo-salarios/",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/proyectos/modelo-salarios",
+      "destination": "/index.html"
+    }
+  ]
+}
