@@ -2611,9 +2611,12 @@
       Object.entries(projectSlugs).map(([key, slug]) => [slug, key])
     );
     const localFile = window.location.protocol === 'file:';
-    const projectUrl = (key) => localFile
-      ? `#proyecto/${projectSlugs[key]}`
-      : `/proyectos/${projectSlugs[key]}/`;
+    const projectUrl = (key) => {
+      if (key === 'github-dynamics') return localFile
+        ? 'proyectos/consultoria-dynamics/index.html'
+        : '/proyectos/consultoria-dynamics/';
+      return localFile ? `#proyecto/${projectSlugs[key]}` : `/proyectos/${projectSlugs[key]}/`;
+    };
     const homeUrl = localFile ? '#ppm-projects' : '/#ppm-projects';
     const projectFromUrl = () => {
       const match = localFile
@@ -2661,6 +2664,10 @@
     };
 
     const navigateProject = (key, returnId = 'ppm-projects') => {
+      if (key === 'github-dynamics') {
+        window.location.assign(projectUrl(key));
+        return;
+      }
       detailReturnId = returnId;
       window.history.pushState({ project: key }, '', projectUrl(key));
       renderProject(key);
@@ -2781,6 +2788,7 @@
       link.href = projectUrl(key);
       link.addEventListener('click', (event) => {
         if (event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+        if (key === 'github-dynamics') return;
         event.preventDefault();
         navigateProject(key);
       });

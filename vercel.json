@@ -114,14 +114,6 @@
       "destination": "/index.html"
     },
     {
-      "source": "/proyectos/consultoria-dynamics/",
-      "destination": "/index.html"
-    },
-    {
-      "source": "/proyectos/consultoria-dynamics",
-      "destination": "/index.html"
-    },
-    {
       "source": "/proyectos/analisis-sistema-salud/",
       "destination": "/index.html"
     },
