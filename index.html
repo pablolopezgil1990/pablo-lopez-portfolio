@@ -1060,6 +1060,19 @@
   #pablo-portfolio-master .ppm-art-green { background: #6c9d75; }
   #pablo-portfolio-master .ppm-art-yellow { background: #e8ba3e; }
   #pablo-portfolio-master .ppm-art-plum { background: #8b6a91; }
+  /* Tarjeta destacada: Observatorio de titulaciones (BOE/RUCT) */
+  #pablo-portfolio-master .ppm-project-grid .ppm-project-card.ppm-featured { grid-column: 1 / -1; flex-direction: row; min-height: 320px; }
+  #pablo-portfolio-master .ppm-featured .ppm-card-art { flex: 1 1 50%; border-bottom: 0; border-right: 1px solid light-dark(#2b281f, #e7ddc2); }
+  #pablo-portfolio-master .ppm-featured .ppm-card-body { flex: 1 1 50%; }
+  #pablo-portfolio-master .ppm-art-ink { background: #fbfaf7; }
+  #pablo-portfolio-master .ppm-mini-barcode { width: 100%; max-width: 420px; color: #111; font-weight: 800; }
+  #pablo-portfolio-master .ppm-mini-barcode strong { display: block; font-size: clamp(44px, 7vw, 72px); line-height: 1; letter-spacing: -.03em; }
+  #pablo-portfolio-master .ppm-mini-barcode span { display: block; font-size: 13px; font-weight: 600; margin: 6px 0 14px; }
+  #pablo-portfolio-master .ppm-mini-barcode i { display: block; height: 92px; border-bottom: 2px solid #111; background: repeating-linear-gradient(90deg, #2340d8 0 2px, transparent 2px 5px, #ef4a2b 5px 7px, transparent 7px 9px, #ef4a2b 9px 11px, transparent 11px 13px, #2340d8 13px 14px, transparent 14px 17px, #ef4a2b 17px 19px, transparent 19px 21px, #f2b400 21px 22px, transparent 22px 25px); }
+  @media (max-width: 680px) {
+    #pablo-portfolio-master .ppm-project-grid .ppm-project-card.ppm-featured { flex-direction: column; }
+    #pablo-portfolio-master .ppm-featured .ppm-card-art { border-right: 0; border-bottom: 1px solid light-dark(#2b281f, #e7ddc2); }
+  }
 
   #pablo-portfolio-master .ppm-mini-flow {
     display: grid;
@@ -2022,6 +2035,17 @@
         </header>
 
         <div class="ppm-project-grid">
+          <article class="ppm-project-card ppm-featured">
+            <div class="ppm-card-art ppm-art-ink" aria-hidden="true">
+              <div class="ppm-mini-barcode"><strong>4.521</strong><span>títulos oficiales nuevos · BOE 2016–2026</span><i></i></div>
+            </div>
+            <div class="ppm-card-body">
+              <span class="ppm-card-num">Destacado · Datos públicos + visualización interactiva</span>
+              <h3>Observatorio de titulaciones universitarias</h3>
+              <p class="ppm-card-desc">Todos los grados, másteres y doctorados nuevos publicados en el BOE desde 2016, cruzados con el RUCT: un relato visual guiado y un dashboard para explorarlos por curso, nivel, universidad y ámbito de estudio.</p>
+              <div class="ppm-card-footer"><div class="ppm-card-stat"><strong>593</strong><span>títulos nuevos en 2025-26, récord de la serie</span></div><a class="ppm-open-project" href="/proyectos/observatorio-titulaciones-boe/">Abrir dashboard →</a></div>
+            </div>
+          </article>
           <article class="ppm-project-card ppm-wide">
             <div class="ppm-card-art ppm-art-orange" aria-hidden="true">
               <div class="ppm-mini-flow">

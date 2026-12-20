@@ -1,0 +1,1077 @@
+<!DOCTYPE html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Análisis de titulaciones oficiales nuevas en España y participaciones universitarias, con trazabilidad al BOE."><title>Observatorio de titulaciones universitarias | BOE / RUCT</title>
+<meta property="og:type" content="website"><meta property="og:title" content="Observatorio de titulaciones universitarias"><meta property="og:description" content="Títulos oficiales nuevos en España desde 2016, por curso, nivel, universidad y ámbito ISCED. Datos públicos del BOE y el RUCT."><meta name="twitter:card" content="summary"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&display=swap"><style>
+:root{color-scheme:light;--color-fg:#1c2736;--color-fg-muted:#58606c;--color-panel:#fff;--color-border-line:#dde0e4;--color-bad:#b42318;--cds-border:#dde0e4;--cds-chart-axis:#b5bbc3;--cds-chart-grid:#e8eaed;--cds-text-secondary:#545b66;--cds-surface-popover:#fff;--cds-text-link:#23477a;--cds-shadow-popover:0 6px 24px #1c273624;--cds-font-size-body:14px;--cds-font-size-caption:12px;--cds-font-size-heading:20px;--cds-font-size-title:28px;--cds-font-weight-medium:600;--cds-gap-xs:5px;--cds-gap-sm:10px;--cds-gap-md:16px;--cds-gap-xl:22px;--cds-pad-sm:9px;--cds-pad-md:18px;--cds-pad-lg:22px;--cds-radius:12px;--font-sans:Public Sans,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;--font-serif:system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif}
+*{box-sizing:border-box}body{margin:0;background:#f3f4f6;color:var(--color-fg);font-family:var(--font-sans);line-height:1.55}.shell{max-width:1450px;margin:0 auto;padding:24px 32px 48px}[hidden]{display:none!important}.vb-top{border-top:5px solid #264776!important}.vb-top .vb-title{font-size:clamp(23px,3vw,32px)!important;font-weight:650;line-height:1.2;color:#1d2c42;letter-spacing:-.7px}.vb-top .vb-nota{margin-top:7px!important;max-width:85ch!important}.vb-top-in{padding:24px!important}.vb-kpis .vb-card{box-shadow:0 2px 6px #16273e0a;border-top:3px solid #9ea5af}.vb-big{font-weight:620!important;letter-spacing:-1.6px;color:#1d2c42}.vb-sec{border:1px solid var(--color-border-line);background:#fff;border-radius:var(--cds-radius);padding:22px;min-width:0;box-shadow:0 2px 9px #16273e08}.vb-sec h2{color:#1f2d41;line-height:1.25;letter-spacing:-.35px}.vb-chart{margin-top:10px}.vb-tabla th{background:#f0f1f2;position:sticky;top:0;z-index:1}.vb-tabla tr:nth-child(even){background:#f8f9fa}.vb-tabla-wrap{max-height:620px;overflow:auto!important}.vb details{padding:16px 21px;background:#fff;border:1px solid var(--color-border-line);border-radius:var(--cds-radius)}.dash-select,.vb-q{border:1px solid #ced2d7;background:#fff;color:#1d2c42;border-radius:7px;padding:8px 11px;font:inherit;min-height:36px}.dash-select:focus-visible,.vb-q:focus-visible{outline:2px solid #264776;outline-offset:2px}.vb-btn{min-height:30px;background:#fafafb!important;white-space:nowrap}.vb-chart .axis text{font-size:11px}.vb-chart svg{max-width:100%}.vb-card h3{font-size:13px!important}.vb-tip{white-space:normal!important;max-width:min(360px,92%);font-size:12px!important}.loading-info{padding:15px 20px;margin:0 0 14px;border:1px solid #bcc1c8;background:#eaedf3;color:#2a3f5d;border-radius:8px}.loading-info.error{color:#b42318;background:#fff3f2;border-color:#efb5af}.vb-hallazgo{margin:6px 0 0;font-size:16px;font-weight:600;color:#264776}:focus-visible{outline:2px solid #264776;outline-offset:2px}@media (prefers-reduced-motion:no-preference){.vb svg{animation:vb-in .3s ease-out}}@keyframes vb-in{from{opacity:.3}}.vb-head2{align-items:flex-start!important}.vb-qmsg:empty{display:none}.vb-fila{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 24px;margin-top:28px}.vb-fila .vb-ctl{width:auto;flex:0 1 400px}.vb-fila .vb-ctl label{flex:1;flex-direction:row;align-items:center;gap:12px;white-space:nowrap}.vb-fila .vb-q{flex:1;width:100%}@media (max-width:650px){.vb-fila .vb-ctl{flex:1 1 100%}.vb-fila .vb-ctl label{flex-direction:column;align-items:stretch;gap:4px}}.vb-kpis{grid-template-columns:repeat(4,minmax(0,1fr))!important}.vb-kpis .vb-niveles{letter-spacing:-.2px}
+@media (max-width:1050px){.vb-kpis{grid-template-columns:repeat(2,minmax(0,1fr))!important}.vb-top .vb-filtros{margin-left:0!important}.vb-top-txt{flex-basis:100%!important}}
+@media (max-width:650px){.shell{padding:12px 12px 30px}.vb-top-in,.vb-sec{padding:15px!important}.vb-kpis{grid-template-columns:minmax(0,1fr)!important}.vb-ctl,.vb-filtros{align-items:stretch;width:100%}.vb-ctl label,.vb-filtros label{flex:1 1 125px;min-width:0}.vb-q,.dash-select{width:100%;min-width:0!important}.vb-ctl label:has(#q-uni){flex-basis:100%}.vb-chart text{font-size:10px!important}.vb-tabla td.t{min-width:200px}.vb-card{padding:18px!important}}
+</style><script src="https://cdn.jsdelivr.net/npm/d3@7.9.0/dist/d3.min.js"></script><script>
+(() => {
+  const source = new Map(), calculators = new Map(), painters = new Map(), listeners = [];
+  const params = {periodo:'serie',top:'20',marco:'rama'};
+  let ready = false, resizeTimer;
+  const pending = {status:'loading',data:[]};
+  const api = window.dash = {
+    colors:['#2340d8','#ef4a2b','#f2b400','#111111','#7f8ff0','#f4917c','#f7d36b','#6b6b6b','#14258a','#a82d18','#bdbdbd'],
+    params:()=>({ ...params }),
+    data:(name)=>source.get(name)||pending,
+    calc:(name, spec)=>calculators.set(name,spec),
+    draw:(name, fn)=>painters.set(name,fn),
+    onData:(fn)=>listeners.push(fn),
+    setParams:(next)=>{for(const [k,v] of Object.entries(next)){if(v===null||v===undefined||v==='')delete params[k];else params[k]=String(v);}if(ready)compute();},
+    init: async()=>{try{
+      if(!window.d3)throw new Error('No se pudo cargar D3. Comprueba la conexión a internet.');
+      const loadCsv=async(name)=>{const response=await fetch(name);if(!response.ok)throw new Error('No se pudo cargar '+name);const bytes=new Uint8Array(await response.arrayBuffer());let text;if(bytes[0]===31&&bytes[1]===139){const stream=new Blob([bytes]).stream().pipeThrough(new DecompressionStream('gzip'));text=await new Response(stream).text();}else{text=new TextDecoder().decode(bytes);}return d3.csvParse(text);}; const [titulos,participaciones]=await Promise.all([loadCsv('titulos.csv.gz'),loadCsv('participaciones.csv.gz')]);
+      if(!titulos.length||!participaciones.length)throw new Error('Los datos del observatorio no están disponibles.');
+      source.set('titulos',{status:'ok',data:titulos});source.set('participaciones',{status:'ok',data:participaciones});
+      ready=true; compute(); document.getElementById('load-state').hidden=true;
+      window.addEventListener('resize',()=>{clearTimeout(resizeTimer);resizeTimer=setTimeout(render,160);});
+    }catch(error){console.error(error);const msg=document.getElementById('load-state');msg.classList.add('error');msg.textContent='Error al cargar los datos: '+error.message;}},
+  };
+  function compute(){
+    for(const [name,spec] of calculators){try{const inputs=spec.inputs.map(x=>api.data(x));if(inputs.some(x=>x.status!=='ok'))throw new Error('Falta una fuente: '+name);const data=spec.fn(...inputs.map(x=>x.data));source.set(name,{status:'ok',data:Array.isArray(data)?data:[]});}catch(error){console.error(name,error);source.set(name,{status:'error',data:[],error});}}
+    listeners.forEach(fn=>{try{fn();}catch(e){console.error(e);}});render();
+  }
+  function render(){for(const el of document.querySelectorAll('[data-draw]')){const fn=painters.get(el.dataset.draw);if(fn){try{fn(el);}catch(error){console.error(el.dataset.draw,error);}}}}
+})();
+</script><style>
+:root{--ink:#111;--paper:#fff;--soft:#6b6b6b;--line:#111;--off:#d9d9d9;--g:#2340d8;--m:#ef4a2b;--d:#f2b400;--font-sans:Archivo,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;--font-serif:Archivo,system-ui,sans-serif}
+body{background:var(--paper)!important;color:var(--ink)}
+.portada{min-height:100svh;display:flex;flex-direction:column;justify-content:space-between;gap:24px;padding:28px clamp(16px,4vw,56px) 22px;border-bottom:2px solid var(--ink)}
+.portada .ante{margin:0;font-size:14px;font-weight:600;letter-spacing:.01em;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;border-bottom:1px solid var(--ink);padding-bottom:10px}
+.portada h1{margin:0;font-size:clamp(28px,4.4vw,56px);font-weight:800;font-stretch:80%;line-height:1;letter-spacing:-.02em;max-width:14ch}
+.cifra{display:flex;align-items:flex-end;gap:clamp(12px,3vw,40px);flex-wrap:wrap}
+.cifra b{font-size:clamp(110px,24vw,360px);font-weight:900;font-stretch:62%;line-height:.78;letter-spacing:-.04em;font-variant-numeric:tabular-nums}
+.cifra span{max-width:22ch;font-size:clamp(17px,1.8vw,24px);line-height:1.2;font-weight:500;padding-bottom:.4em}
+#codigo{display:block;width:100%;height:clamp(80px,14vh,150px)}
+.codigo-wrap{position:relative}.codigo-zona{position:relative}.anios{position:relative;height:30px;font-size:13px;font-weight:600}.anios span{position:absolute;top:0;border-left:1px solid var(--ink);height:10px}.anios b{position:absolute;top:11px;transform:translateX(-50%);font-weight:600}.cod-marca{position:absolute;top:-6px;border:2px solid var(--ink);pointer-events:none}.cod-tip{position:absolute;z-index:5;pointer-events:none;min-width:220px;max-width:min(320px,90vw);background:var(--paper);border:2px solid var(--ink);padding:12px 14px;font-size:14px;line-height:1.35}.cod-tip small{display:block;font-size:12px;color:var(--soft)}.cod-tip strong{display:block;font-size:22px;font-weight:800;font-stretch:80%}.cod-tip p{margin:4px 0 6px;font-weight:600}.cod-tip i{display:inline-block;width:9px;height:9px;margin-right:5px}.cod-tip span{white-space:nowrap;margin-right:10px}
+@media (prefers-reduced-motion:no-preference){.codigo-wrap{animation:barrido 1.8s cubic-bezier(.2,.7,.2,1) both}}
+@keyframes barrido{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0 0 0 0)}}
+.pie-portada{display:flex;justify-content:space-between;align-items:baseline;gap:16px;flex-wrap:wrap;font-size:14px;color:var(--soft)}
+.ley i{font-style:normal;margin-right:14px;color:var(--ink)}.ley i::before{content:"";display:inline-block;width:10px;height:10px;margin-right:6px;vertical-align:-1px}
+.ley .g::before{background:var(--g)}.ley .m::before{background:var(--m)}.ley .d::before{background:var(--d)}
+.botones{display:flex;gap:28px;flex-wrap:wrap}@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}#cabecera{scroll-margin-top:16px}.volver,.autoria a{color:var(--ink);text-decoration:none;border-bottom:1px solid var(--ink)}.autoria{border-top:2px solid var(--ink);padding:18px clamp(16px,4vw,56px) 28px;font-size:14px}.autoria p{margin:0}
+.bajar{color:var(--ink);font-weight:700;text-decoration:none;border-bottom:2px solid var(--ink)}
+.historia{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(16px,4vw,56px);max-width:1400px;margin:0 auto;padding:0 clamp(16px,4vw,56px)}
+.figura{position:sticky;top:8vh;height:84vh;grid-column:2;grid-row:1;display:flex;align-items:center}
+.figura svg{width:100%;height:100%;overflow:visible}
+.pasos{grid-column:1;grid-row:1;padding:30vh 0 40vh}
+.paso{min-height:72vh;opacity:.25;transition:opacity .4s}
+.paso.activo{opacity:1}
+.paso h2{margin:0 0 12px;font-size:clamp(30px,3.6vw,48px);font-weight:800;font-stretch:80%;line-height:1;letter-spacing:-.02em}
+.paso p{margin:0;font-size:18px;line-height:1.5;max-width:38ch}
+.paso mark{background:none;color:inherit;box-shadow:inset 0 -.45em 0 var(--hl,#f2b40066)}
+.u-lbl{font-size:11px;fill:var(--soft)}.u-tot{font-size:12px;font-weight:700;fill:var(--ink)}.u-anot{font-size:14px;font-weight:800;fill:var(--ink)}
+@media (max-width:900px){.historia{grid-template-columns:minmax(0,1fr)}.figura{grid-column:1;grid-row:1;top:0;height:56vh;align-self:start}.pasos{grid-column:1;grid-row:1;padding:62vh 0 20vh;position:relative;z-index:1}.paso{min-height:auto;margin:0 0 75vh;opacity:1;background:var(--paper);border-top:2px solid var(--ink);padding:14px 0 18px}.paso h2{font-size:28px}.paso p{font-size:16px}.cifra b{font-size:42vw}}.ley i{white-space:nowrap}
+.shell{max-width:1400px!important}
+.vb-top,.vb-sec,.vb-card,.vb details{border-radius:0!important;box-shadow:none!important;border:0!important;border-top:2px solid var(--ink)!important;background:var(--paper)!important}
+.vb-top{border-top:8px solid var(--ink)!important}
+.vb-top .vb-title{font-size:clamp(36px,5vw,64px)!important;font-weight:900!important;font-stretch:70%;letter-spacing:-.03em!important;color:var(--ink)!important;line-height:.95!important}
+.vb-hallazgo{color:var(--ink)!important;font-weight:600!important}
+.vb-sec h2{font-size:clamp(24px,2.6vw,34px)!important;font-weight:800!important;font-stretch:85%;letter-spacing:-.02em;line-height:1.05}
+.vb-card .vb-val,.vb-kpis b{font-stretch:70%}
+.dash-select,.vb-q{border-radius:0!important;border:1px solid var(--ink)!important}
+.vb-btn{border-radius:0!important}
+.vb-tabla th{background:#f3f3f3!important}.vb-tabla-wrap{border-radius:0!important}
+:focus-visible{outline:2px solid var(--g)!important}
+@media (prefers-reduced-motion:reduce){.paso{transition:none}}
+</style></head><body>
+<header class="portada" id="portada">
+  <p class="ante"><a class="volver" href="/">← Portfolio de Pablo López Gil</a><span>Títulos universitarios oficiales en España</span><span>BOE · RUCT · 2016–2026</span></p>
+  <h1>Observatorio de titulaciones universitarias</h1>
+  <div class="cifra"><b id="cifra">4.521</b><span id="cifra-txt">títulos oficiales nuevos publicados en el BOE desde septiembre de 2016</span></div>
+  <div>
+    <div class="codigo-zona"><div class="codigo-wrap"><canvas id="codigo" role="img" aria-label="Cada título nuevo como una línea vertical, en orden de publicación en el BOE, coloreada por nivel"></canvas></div><div class="anios" id="anios" aria-hidden="true"></div><div class="cod-marca" id="cod-marca" hidden></div><div class="cod-tip" id="cod-tip" role="status" hidden></div></div>
+    <div class="pie-portada"><p class="ley">Cada línea es un título, en orden de publicación. <i class="g">Grado</i><i class="m">Máster</i><i class="d">Doctorado</i></p><span class="botones"><a class="bajar" href="#historia">Baja para leer la historia</a><a class="bajar" href="#cabecera">Explora los datos</a></span></div>
+  </div>
+</header>
+<section class="historia" id="historia" aria-label="Historia de los títulos nuevos">
+  <div class="figura"><svg id="unidades" role="img" aria-label="Cada título nuevo representado como una casilla"></svg></div>
+  <div class="pasos">
+    <article class="paso" data-paso="1"><h2>Una casilla, un título.</h2><p>Los 4.521 títulos nuevos, agrupados por el curso académico en que aparecieron en el BOE. El curso 2026-27 acaba de empezar.</p></article>
+    <article class="paso" data-paso="2"><h2>Casi dos de cada tres son másteres.</h2><p><mark style="--hl:#ef4a2b55">2.873 másteres</mark>, <mark style="--hl:#2340d855">1.421 grados</mark> y <mark style="--hl:#f2b40088">227 doctorados</mark>.</p></article>
+    <article class="paso" data-paso="3"><h2>El Grado se ha triplicado.</h2><p>De 65 grados nuevos en 2016-17 a 214 en 2025-26, el curso con más títulos de toda la serie: 593.</p></article>
+    <article class="paso" data-paso="4"><h2>Pocos títulos se comparten.</h2><p>Solo 313 títulos, el 6,9 %, los imparten varias universidades juntas. El resto nace en una sola.</p></article>
+    <article class="paso" data-paso="5"><h2>Negocios y derecho, a la cabeza.</h2><p>Por ámbito ISCED, Negocios, administración y derecho suma 731 títulos. Le siguen Salud (636) e Ingeniería, industria y construcción (602). 209 títulos no tienen ámbito asignado.</p></article>
+    <article class="paso" data-paso="6"><h2>Las privadas ya superan a las públicas.</h2><p>En 2016-17, las universidades privadas sumaban el 28 % de las participaciones en títulos nuevos. En 2025-26, el 55 %. Desde 2021-22 se disputan el primer puesto curso a curso. Una participación es una universidad en un título.</p></article>
+  </div>
+</section>
+<main class="shell"><div class="loading-info" id="load-state" role="status">Cargando los datos del observatorio…</div><style>
+.vb{display:flex;flex-direction:column;gap:var(--cds-gap-xl);color:var(--color-fg);font-family:var(--font-sans)}
+.vb-top{background:var(--color-panel);border:1px solid var(--color-border-line);border-radius:var(--cds-radius);overflow:hidden}
+.vb-franja{display:block;width:100%;height:6px;object-fit:fill}
+.vb-top-in{display:flex;flex-wrap:wrap;align-items:center;gap:var(--cds-gap-md);padding:var(--cds-pad-md) var(--cds-pad-lg)}
+.vb-logo{display:block;height:44px;width:auto;background:#fff;border-radius:6px;padding:2px 6px}
+.vb-top-txt{flex:1 1 320px;min-width:0}
+.vb-top .vb-title{font-size:1.5rem;margin:0 0 2px}
+.vb-top .vb-filtros{flex:0 0 auto;margin-left:auto}
+.vb-top .vb-top-txt .vb-nota{margin:0;max-width:62ch}
+.vb-title{font-family:var(--font-serif);font-weight:300;font-size:var(--cds-font-size-title);margin:0 0 var(--cds-gap-xs)}
+.vb-lead{font-size:var(--cds-font-size-body);margin:0;max-width:70ch}
+.vb-lead b{font-weight:var(--cds-font-weight-medium);font-variant-numeric:tabular-nums}
+.vb-filtros{display:flex;flex-wrap:wrap;gap:var(--cds-gap-md);align-items:flex-end}
+.vb-filtros label,.vb-ctl label{display:flex;flex-direction:column;gap:var(--cds-gap-xs);font-size:var(--cds-font-size-caption);color:var(--color-fg-muted)}
+.vb-nota{font-size:var(--cds-font-size-caption);color:var(--color-fg-muted);margin:0}
+.vb-kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:var(--cds-gap-md)}
+.vb-card{background:var(--color-panel);border:1px solid var(--color-border-line);border-radius:var(--cds-radius);padding:var(--cds-pad-lg);min-width:0}
+.vb-card h3{font-size:var(--cds-font-size-caption);font-weight:var(--cds-font-weight-medium);color:var(--color-fg-muted);margin:0 0 var(--cds-gap-sm)}
+.vb-big{font-family:var(--font-serif);font-weight:300;font-size:2.4rem;line-height:1.1;font-variant-numeric:tabular-nums;margin:0}
+.vb-delta{font-size:var(--cds-font-size-caption);color:var(--color-fg-muted);margin:var(--cds-gap-xs) 0 0;font-variant-numeric:tabular-nums}
+.vb-niveles{display:grid;grid-template-columns:auto 1fr auto;gap:var(--cds-gap-xs) var(--cds-gap-sm);align-items:baseline;font-size:var(--cds-font-size-body);font-variant-numeric:tabular-nums}
+.vb-niveles.sin-comp{grid-template-columns:1fr auto}
+.vb-niveles .n{font-weight:var(--cds-font-weight-medium);text-align:right}
+.vb-niveles .d{font-size:var(--cds-font-size-caption);color:var(--color-fg-muted);text-align:right}
+.vb-activo{display:flex;align-items:center;gap:var(--cds-gap-sm);padding:var(--cds-pad-sm) var(--cds-pad-lg);border-top:1px solid var(--color-border-line);background:color-mix(in srgb,var(--color-fg) 3%,transparent);font-size:var(--cds-font-size-caption);color:var(--color-fg-muted)}
+.vb-activo[hidden]{display:none}
+.vb-activo .vb-btn{display:inline-flex;align-items:center;gap:6px;max-width:100%;min-width:0;min-height:32px}
+.vb-activo .vb-btn span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.vb-activo .vb-btn::after{content:"\2715";flex:none}
+.vb-sec{display:flex;flex-direction:column;gap:var(--cds-gap-sm)}
+.vb-sec h2{font-size:var(--cds-font-size-heading);font-weight:var(--cds-font-weight-medium);margin:0}
+.vb-head2{display:flex;flex-wrap:wrap;justify-content:space-between;gap:var(--cds-gap-md);align-items:flex-end}
+.vb-ctl{display:flex;flex-wrap:wrap;gap:var(--cds-gap-md)}
+.vb-chart{position:relative;min-height:300px;width:100%}
+.vb-chart svg{display:block;overflow:visible}
+.vb-chart text{font-family:var(--font-sans);font-size:var(--cds-font-size-caption);fill:var(--cds-text-secondary)}
+.vb-chart .lbl{fill:var(--color-fg)}
+.vb-chart .lbl-strong{fill:var(--color-fg);font-weight:var(--cds-font-weight-medium)}
+.vb-chart .grid line{stroke:var(--cds-chart-grid)}
+.vb-chart .axis line,.vb-chart .axis path{stroke:var(--cds-chart-axis)}
+.vb-chart .err{color:var(--color-bad);font-size:var(--cds-font-size-body);padding:var(--cds-pad-md) 0}
+.vb-leyenda{display:flex;flex-wrap:wrap;gap:var(--cds-gap-md);font-size:var(--cds-font-size-caption);color:var(--color-fg-muted);margin:0;padding:0;list-style:none}
+.vb-leyenda li{display:flex;align-items:center;gap:var(--cds-gap-xs)}
+.vb-sw{display:inline-block;width:10px;height:10px;border-radius:2px}
+.vb-tip{position:absolute;pointer-events:none;background:var(--cds-surface-popover);border:1px solid var(--cds-border);box-shadow:var(--cds-shadow-popover);border-radius:var(--cds-radius);padding:6px 8px;font-size:var(--cds-font-size-caption);color:var(--color-fg);opacity:0;white-space:nowrap;z-index:5;font-variant-numeric:tabular-nums}
+.vb-tip .t{font-weight:var(--cds-font-weight-medium);margin-bottom:2px}
+.vb-tip .s{color:var(--cds-text-secondary)}
+.vb-btn{font:inherit;font-size:var(--cds-font-size-caption);color:var(--color-fg);background:var(--color-panel);border:1px solid var(--color-border-line);border-radius:var(--cds-radius);padding:4px 10px;cursor:pointer}
+.vb-btn:hover{border-color:var(--color-fg-muted)}
+.vb-btn:focus-visible,.vb-chart .clic:focus-visible{outline:2px solid var(--color-fg);outline-offset:1px}
+.vb-chart .clic{cursor:pointer}
+.vb-sel{display:flex;flex-wrap:wrap;align-items:center;gap:var(--cds-gap-sm);margin:0;font-size:var(--cds-font-size-body)}
+.vb-sel b{font-weight:var(--cds-font-weight-medium);font-variant-numeric:tabular-nums}
+.vb-tabla-wrap{overflow-x:auto;border:1px solid var(--color-border-line);border-radius:var(--cds-radius)}
+.vb-tabla{width:100%;border-collapse:collapse;font-size:var(--cds-font-size-caption);font-variant-numeric:tabular-nums}
+.vb-tabla th{text-align:left;font-weight:var(--cds-font-weight-medium);color:var(--color-fg-muted);padding:var(--cds-pad-sm) var(--cds-pad-md);border-bottom:1px solid var(--color-border-line);white-space:nowrap}
+.vb-tabla td{padding:var(--cds-pad-sm) var(--cds-pad-md);border-bottom:1px solid var(--color-border-line);vertical-align:top}
+.vb-tabla td.t{min-width:260px}
+.vb-tabla td.u{min-width:200px;color:var(--cds-text-secondary)}
+.vb-tabla td.f{white-space:nowrap}
+.vb-tabla td.f a{color:var(--cds-text-link,#0082e1);text-decoration:underline}
+.vb-q{font:inherit;font-size:var(--cds-font-size-body);color:var(--color-fg);background:var(--color-panel);border:1px solid var(--color-border-line);border-radius:var(--cds-radius);padding:5px 10px;min-width:200px}
+.vb-q::placeholder{color:var(--color-fg-muted);font-style:italic;opacity:.75}
+.vb-q:focus-visible{outline:2px solid var(--color-fg);outline-offset:1px}
+.vb-qmsg{min-height:1.2em}
+.vb-tabla tr:last-child td{border-bottom:0}
+.vb details{font-size:var(--cds-font-size-caption);color:var(--color-fg-muted)}
+.vb details summary{cursor:pointer}
+.vb details p{margin:var(--cds-gap-xs) 0 0;max-width:80ch}
+</style>
+
+<div class="vb">
+  <header class="vb-top" id="cabecera">
+    <div class="vb-top-in">
+      <div class="vb-top-txt">
+    <h2 class="vb-title">Explora los datos</h2><p class="vb-hallazgo">Sistema universitario español · BOE / RUCT</p>
+    <p class="vb-nota" id="nota-periodo">Títulos oficiales nuevos, según su primera publicación en el BOE. <span data-varios hidden>Cursos <span data-draw="v" data-source="periodo" data-field="lista" data-row="0">—</span> (de septiembre a agosto)<span data-comp>; cada curso, frente al anterior</span>.</span><span data-uno>Del <span data-draw="v" data-fmt="fecha" data-source="periodo" data-field="desde" data-row="0">—</span> al <span data-draw="v" data-fmt="fecha" data-source="periodo" data-field="hasta" data-row="0">—</span><span data-comp>, comparado con <span data-draw="v" data-fmt="fecha" data-source="periodo" data-field="comp_desde" data-row="0">—</span> – <span data-draw="v" data-fmt="fecha" data-source="periodo" data-field="comp_hasta" data-row="0">—</span></span>.</span> <span id="nota-uni" data-draw="busq" data-k="nota" hidden></span></p>
+      </div>
+    <div class="vb-filtros" id="filtros" role="group" aria-label="Filtros de toda la página">
+    <label>Periodo
+      <select class="dash-select" id="f-periodo" aria-label="Periodo">
+        <option value="serie">Todos los periodos</option>
+        <option value="__varios" disabled hidden>Varios cursos</option>
+        <option value="curso2627">Curso 2026-27 (en marcha)</option>
+        <option value="curso2526">Curso 2025-26</option>
+        <option value="c2024">Curso 2024-25</option>
+        <option value="c2023">Curso 2023-24</option>
+        <option value="c2022">Curso 2022-23</option>
+        <option value="c2021">Curso 2021-22</option>
+        <option value="c2020">Curso 2020-21</option>
+        <option value="c2019">Curso 2019-20</option>
+        <option value="c2018">Curso 2018-19</option>
+        <option value="c2017">Curso 2017-18</option>
+        <option value="c2016">Curso 2016-17</option>
+      </select>
+    </label>
+    <label>Nivel
+      <select class="dash-select" id="f-nivel" aria-label="Nivel">
+        <option value="">Todos los niveles</option>
+        <option value="Grado">Grado</option>
+        <option value="Máster">Máster</option>
+        <option value="Doctorado">Doctorado</option>
+      </select>
+    </label>
+    </div>
+    </div>
+    <div class="vb-activo" id="uni-activo" hidden>
+      <span>Filtrando por universidad</span>
+      <button type="button" class="vb-btn" id="uni-quitar"><span id="uni-nombre"></span></button>
+    </div>
+    <div class="vb-activo" id="tit-activo" hidden>
+      <span>Filtrando por título que contiene</span>
+      <button type="button" class="vb-btn" id="tit-quitar"><span id="tit-nombre" data-draw="busq" data-k="tit">—</span></button>
+    </div>
+  </header>
+
+  <section class="vb-kpis" id="indicadores">
+    <div class="vb-card" id="kpi-titulos" data-embeddable>
+      <h3>Títulos únicos</h3>
+      <p class="vb-big"><span data-draw="v" data-source="kpis" data-field="titulos" data-where="grupo=Total" class="dash-skeleton">—</span></p>
+      <p class="vb-delta" data-nocomp>Títulos distintos, contados una sola vez aunque los impartan varias universidades.</p>
+      <p class="vb-delta" data-comp><span data-draw="v" data-source="kpis" data-field="titulos_dir" data-where="grupo=Total">—</span> <span data-draw="v" data-fmt="pct" data-source="kpis" data-field="titulos_var" data-where="grupo=Total">—</span> frente a <span data-draw="v" data-source="kpis" data-field="titulos_prev" data-where="grupo=Total">—</span> <span data-draw="v" data-source="periodo" data-field="comp_txt" data-row="0">un año antes</span></p>
+    </div>
+    <div class="vb-card" id="kpi-participaciones" data-embeddable>
+      <h3>Participaciones universitarias</h3>
+      <p class="vb-big"><span data-draw="v" data-source="kpis" data-field="participaciones" data-where="grupo=Total" class="dash-skeleton">—</span></p>
+      <p class="vb-delta" data-nocomp>Una fila por universidad en cada título: un título conjunto cuenta varias veces.</p>
+      <p class="vb-delta" data-comp><span data-draw="v" data-source="kpis" data-field="participaciones_dir" data-where="grupo=Total">—</span> <span data-draw="v" data-fmt="pct" data-source="kpis" data-field="participaciones_var" data-where="grupo=Total">—</span> frente a <span data-draw="v" data-source="kpis" data-field="participaciones_prev" data-where="grupo=Total">—</span> <span data-draw="v" data-source="periodo" data-field="comp_txt" data-row="0">un año antes</span></p>
+    </div>
+    <div class="vb-card" id="kpi-conjuntos" data-embeddable>
+      <h3>Títulos conjuntos (interuniversitarios)</h3>
+      <p class="vb-big"><span data-draw="v" data-fmt="pct" data-source="kpis" data-field="pct_conjuntos" data-where="grupo=Total" class="dash-skeleton">—</span></p>
+      <p class="vb-delta"><span data-draw="v" data-source="kpis" data-field="conjuntos" data-where="grupo=Total">—</span> títulos conjuntos sobre el total de títulos únicos</p>
+    </div>
+    <div class="vb-card" id="kpi-niveles" data-embeddable>
+      <h3>Títulos únicos por nivel</h3>
+      <div class="vb-niveles">
+        <span>Grado</span><span class="n" data-draw="v" data-source="kpis" data-field="titulos" data-where="grupo=Grado">—</span><span class="d" data-comp><span data-draw="v" data-source="kpis" data-field="titulos_dir" data-where="grupo=Grado">—</span> <span data-draw="v" data-fmt="pct" data-source="kpis" data-field="titulos_var" data-where="grupo=Grado">—</span></span>
+        <span>Máster</span><span class="n" data-draw="v" data-source="kpis" data-field="titulos" data-where="grupo=Máster">—</span><span class="d" data-comp><span data-draw="v" data-source="kpis" data-field="titulos_dir" data-where="grupo=Máster">—</span> <span data-draw="v" data-fmt="pct" data-source="kpis" data-field="titulos_var" data-where="grupo=Máster">—</span></span>
+        <span>Doctorado</span><span class="n" data-draw="v" data-source="kpis" data-field="titulos" data-where="grupo=Doctorado">—</span><span class="d" data-comp><span data-draw="v" data-source="kpis" data-field="titulos_dir" data-where="grupo=Doctorado">—</span> <span data-draw="v" data-fmt="pct" data-source="kpis" data-field="titulos_var" data-where="grupo=Doctorado">—</span></span>
+      </div>
+      <p class="vb-delta">Siempre los tres niveles, sea cual sea el filtro de nivel.</p>
+    </div>
+  </section>
+
+  <section class="vb-sec" id="evolucion" data-embeddable>
+    <h2>Títulos nuevos por curso académico (septiembre a agosto)</h2>
+    <ul class="vb-leyenda" data-source="evolucion">
+      <li><span class="vb-sw" data-sw="0"></span>Grado</li>
+      <li><span class="vb-sw" data-sw="1"></span>Máster</li>
+      <li><span class="vb-sw" data-sw="2"></span>Doctorado</li>
+    </ul>
+    <div class="vb-chart dash-skeleton" data-draw="evolucion" data-source="evolucion"></div>
+    <p class="vb-nota">Serie completa desde el curso 2016-17. Pulsa una barra para filtrar toda la página por ese curso; con Ctrl + clic puedes sumar varios, y pulsa de nuevo para volver a todos los periodos. El último curso está en marcha y todavía incompleto.</p>
+  </section>
+
+  <section class="vb-sec" id="ranking" data-embeddable>
+    <div class="vb-head2">
+      <h2>Universidades con más participaciones en títulos nuevos del periodo</h2>
+      <div class="vb-ctl">
+        <label>Buscar universidad
+          <input type="search" class="vb-q" id="q-uni" placeholder="Por ejemplo, Valencia" autocomplete="off" aria-label="Buscar universidad">
+        </label>
+        <label>Naturaleza
+          <select class="dash-select" id="f-naturaleza" aria-label="Naturaleza">
+            <option value="">Todas</option>
+            <option value="Pública">Públicas</option>
+            <option value="Privada">Privadas</option>
+          </select>
+        </label>
+        <label>Mostrar
+          <select class="dash-select" id="f-top" aria-label="Número de universidades">
+            <option value="10">10</option>
+            <option value="20">20</option>
+            <option value="40">40</option>
+          </select>
+        </label>
+      </div>
+    </div>
+    <p class="vb-nota vb-qmsg" id="q-uni-msg" data-draw="busq" data-k="msg-uni" role="status" hidden></p>
+    <ul class="vb-leyenda" data-source="ranking">
+      <li><span class="vb-sw" data-sw="0"></span>Títulos individuales (una sola universidad)</li>
+      <li><span class="vb-sw" data-sw="1"></span>Participaciones en títulos conjuntos</li>
+    </ul>
+    <div class="vb-chart dash-skeleton" data-draw="ranking" data-source="ranking"></div>
+    <p class="vb-nota">Pulsa una universidad para filtrar toda la página por ella; con Ctrl + clic puedes sumar varias. Para quitar el filtro, pulsa de nuevo o la ✕ de la franja bajo la cabecera. Una participación es una universidad en un título: un título conjunto de cuatro universidades cuenta una vez para cada una. Por eso la suma de participaciones no es el número de títulos.</p>
+  </section>
+
+  <section class="vb-sec" id="tematica" data-embeddable>
+    <div class="vb-head2">
+      <h2>Distribución temática de los títulos nuevos</h2>
+      <div class="vb-ctl">
+        <label>Clasificación
+          <select class="dash-select" id="f-marco" aria-label="Clasificación temática">
+            <option value="rama">Rama de conocimiento › campo de estudio (RUCT)</option>
+            <option value="isced">ISCED 2013: ámbito amplio › específico</option>
+          </select>
+        </label>
+      </div>
+    </div>
+    <div class="vb-chart dash-skeleton" data-draw="tematica" data-source="tematica"></div>
+    <p class="vb-nota" id="nota-tematica"><span data-draw="v" data-source="tematica_resumen" data-field="sin_clasificar" data-row="0">—</span> de <span data-draw="v" data-source="tematica_resumen" data-field="total" data-row="0">—</span> títulos no tienen clasificación en esta selección y no aparecen en el gráfico, pero sí en el listado.<span id="nota-forzados"> Incluye <span data-draw="v" data-source="tematica_resumen" data-field="forzados" data-row="0">—</span> Doctorados con ISCED asignado por nombre, sin fuente oficial.</span><span id="nota-campo"> Los títulos sin campo de estudio en el RUCT (todos los Doctorados y alguno más) aparecen como «Sin campo de estudio (RUCT)».</span></p>
+    <div class="vb-fila">
+    <p class="vb-sel" id="listado-cab"><span>Listado: <b data-draw="v" data-source="listado_resumen" data-field="etiqueta" data-row="0">—</b></span><span>· <b data-draw="v" data-source="listado_resumen" data-field="n" data-row="0">—</b> títulos</span><button type="button" class="vb-btn" id="sel-quitar" hidden>Quitar selección</button></p>
+    <div class="vb-ctl">
+      <label>Buscar título
+        <input type="search" class="vb-q" id="q-tit" placeholder="Por ejemplo, Economía" autocomplete="off" aria-label="Buscar título">
+      </label>
+    </div>
+    </div>
+    <p class="vb-nota vb-qmsg" id="q-tit-msg" data-draw="busq" data-k="msg-tit" role="status" hidden></p>
+    <p class="vb-nota" id="listado-ayuda">Escribe una palabra para buscar en los títulos: la página entera se filtra por los títulos que la contienen (sin distinguir mayúsculas ni tildes). Pulsa un rectángulo del mapa para filtrar el listado por él, o el título de un grupo para ver todo el grupo. Con Ctrl + clic puedes sumar varios. Pulsa de nuevo para quitar la selección.</p>
+    <div class="vb-tabla-wrap" id="listado-tabla" data-embeddable>
+      <table class="vb-tabla" data-source="listado" data-row-key="codigo">
+        <thead><tr><th data-field="codigo">Código RUCT</th><th data-field="titulo">Título</th><th data-field="nivel">Nivel</th><th data-field="fecha_boe">Publicación BOE</th><th data-field="universidades_lista">Universidades</th></tr></thead>
+        <tbody data-draw="listado"></tbody>
+      </table>
+    </div>
+    <p class="vb-nota">Mostrando <b data-draw="v" data-source="listado_resumen" data-field="mostrados" data-row="0">—</b> de <b data-draw="v" data-source="listado_resumen" data-field="n" data-row="0">—</b> títulos, los más recientes primero. <button type="button" class="vb-btn" id="lista-mas" hidden>Mostrar 100 más</button></p>
+  </section>
+
+  <details id="notas">
+    <summary>Definiciones y fuentes</summary>
+    <p>Títulos únicos: códigos RUCT distintos, contados en la fecha de su primera publicación en el BOE (oficialización). Participaciones: filas título-universidad. Las dos cifras no se suman ni se comparan entre sí.</p>
+    <p>Clasificación ISCED 2013: SIIU y DUNA del Ministerio, con nombres de la CNED-F 2014 del INE. Rama: RUCT, completada con el SIIU para los Doctorados. Naturaleza de la universidad: SIIU 2026-27.</p>
+    <p>Serie histórica acotada desde 2016 a favor de la estabilidad de la misma.</p>
+  </details>
+</div>
+
+<script>
+const NIVELES = ['Grado', 'Máster', 'Doctorado'];
+const loc = d3.formatLocale({decimal: ',', thousands: '.', grouping: [3], currency: ['', ' €']});
+const fInt = loc.format(',d');
+const f1 = loc.format(',.1f');
+const MESES = ['ene', 'feb', 'mar', 'abr', 'may', 'jun', 'jul', 'ago', 'sep', 'oct', 'nov', 'dic'];
+const fFecha = (s) => s ? `${Number(s.slice(8, 10))} ${MESES[Number(s.slice(5, 7)) - 1]} ${s.slice(0, 4)}` : '—';
+const en = (f, a, b) => !!f && f >= a && f <= b;
+const r1 = (x) => Math.round(x * 10) / 10;
+const NORM = new Map();
+const SEG = {t: null, p: null, key: null, res: null};
+
+window.vb = {
+  NIVELES, fInt, f1, fFecha,
+  lista(n) { return (dash.params()[n] || '').split('|').filter(Boolean); },
+  enP(f, P) { return !!f && P.some((r) => f >= r.desde && f <= r.hasta); },
+  norm(s) {
+    let v = NORM.get(s);
+    if (v === undefined) { v = (s || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase(); NORM.set(s, v); }
+    return v;
+  },
+  // Segmentación común a toda la página: buscador de título, buscador de universidad y universidades elegidas.
+  // Sin coincidencias, un buscador no segmenta (la página no se vacía) y el aviso lo dice.
+  seg(t0, p0) {
+    const pr = dash.params();
+    const qt = vb.norm((pr.qt || '').trim()), qu = vb.norm((pr.qu || '').trim());
+    const explicitas = vb.lista('uni');
+    const key = `${qt}§${qu}§${explicitas.join('|')}`;
+    if (SEG.t === t0 && SEG.p === p0 && SEG.key === key) return SEG.res;
+    let tit = t0, par = p0, nTit = null, buscadas = null;
+    if (qt) {
+      const cods = new Set();
+      for (const t of t0) if (vb.norm(t.titulo).includes(qt)) cods.add(t.codigo);
+      nTit = cods.size;
+      if (cods.size) { tit = t0.filter((t) => cods.has(t.codigo)); par = p0.filter((r) => cods.has(r.codigo)); }
+    }
+    const parTit = par;
+    if (qu) {
+      const nombres = new Set();
+      for (const r of p0) if (r.universidad && !nombres.has(r.universidad) && vb.norm(r.universidad).includes(qu)) nombres.add(r.universidad);
+      buscadas = nombres;
+    }
+    const efectivas = explicitas.length ? explicitas : buscadas && buscadas.size ? [...buscadas] : [];
+    if (efectivas.length) {
+      const uni = new Set(efectivas);
+      par = par.filter((r) => uni.has(r.universidad));
+      const cod = new Set(par.map((r) => r.codigo));
+      tit = tit.filter((t) => cod.has(t.codigo));
+    }
+    const res = {titulos: tit, participaciones: par, parTit, uni: efectivas, buscadas: buscadas && buscadas.size ? buscadas : null,
+      nTit, nUni: buscadas ? buscadas.size : null, qt: nTit ? (pr.qt || '').trim() : '', qu: buscadas && buscadas.size ? (pr.qu || '').trim() : ''};
+    SEG.t = t0; SEG.p = p0; SEG.key = key; SEG.res = res;
+    return res;
+  },
+  fmt(v, kind) {
+    if (v === null || v === undefined || v === '') return '—';
+    if (kind === 'pct') return `${f1(Number(v))} %`;
+    if (kind === 'fecha') return fFecha(v);
+    if (typeof v === 'number') return fInt(v);
+    return String(v);
+  },
+  tip(el) {
+    const tip = document.createElement('div');
+    tip.className = 'vb-tip';
+    el.appendChild(tip);
+    return {
+      show(evt, title, lines) {
+        tip.replaceChildren();
+        const t = document.createElement('div'); t.className = 't'; t.textContent = title; tip.appendChild(t);
+        for (const l of lines) { const d = document.createElement('div'); d.className = 's'; d.textContent = l; tip.appendChild(d); }
+        const r = el.getBoundingClientRect();
+        let x = evt.clientX - r.left + 12, y = evt.clientY - r.top + 12;
+        const w = tip.offsetWidth, h = tip.offsetHeight;
+        if (x + w > el.clientWidth) x = Math.max(0, evt.clientX - r.left - w - 12);
+        if (y + h > el.clientHeight) y = Math.max(0, evt.clientY - r.top - h - 12);
+        tip.style.left = `${x}px`; tip.style.top = `${y}px`; tip.style.opacity = '1';
+      },
+      hide() { tip.style.opacity = '0'; },
+    };
+  },
+  fallo(el, d, texto) {
+    if (d.status !== 'loading') el.classList.remove('dash-skeleton');
+    if (d.status === 'error') {
+      const p = document.createElement('p'); p.className = 'err'; p.textContent = texto;
+      el.replaceChildren(p); return true;
+    }
+    if (d.status !== 'ok' || !d.data || !d.data.length) { el.replaceChildren(); el.textContent = '—'; return true; }
+    return false;
+  },
+};
+
+dash.calc('periodo', {
+  inputs: ['titulos'],
+  title: 'Periodo seleccionado',
+  description: 'Fechas del periodo elegido y del mismo periodo un año antes, hasta la última publicación en el BOE de la base.',
+  fn: (titulos) => {
+    let ultima = '';
+    for (const t of titulos) if (t.fecha_boe && t.fecha_boe > ultima) ultima = t.fecha_boe;
+    if (!ultima) return [];
+    const menosUnAnio = (d) => `${Number(d.slice(0, 4)) - 1}${d.slice(4)}`;
+    const cursos = [];
+    for (const p of vb.lista('periodo')) {
+      const mc = /^c(\d{4})$/.exec(p);
+      const yc = mc ? Number(mc[1]) : p === 'curso2526' ? 2025 : p === 'curso2627' ? 2026 : 0;
+      if (yc && !cursos.includes(yc)) cursos.push(yc);
+    }
+    cursos.sort((x, y) => x - y);
+    if (!cursos.length) {
+      return [{etiqueta: 'Todos los periodos', desde: '2016-09-01', hasta: ultima, ultima, comp_desde: null, comp_hasta: null, comp_txt: '', lista: ''}];
+    }
+    const filas = cursos.map((yc) => {
+      const fin = `${yc + 1}-08-31`, parcial = ultima < fin;
+      const desde = `${yc}-09-01`, hasta = parcial ? ultima : fin, comp = yc >= 2017;
+      return {etiqueta: `Curso ${yc}-${String(yc + 1).slice(2)}${parcial ? ' (en marcha)' : ''}`, desde, hasta, ultima, parcial,
+        comp_desde: comp ? menosUnAnio(desde) : null, comp_hasta: comp ? menosUnAnio(fin) : null};
+    });
+    const todos = filas.every((f) => f.comp_desde);
+    filas[0].comp_txt = !todos ? '' : filas.length > 1 ? 'en los cursos anteriores completos' : filas[0].parcial ? 'en el curso anterior completo' : 'en el curso anterior';
+    filas[0].lista = filas.map((f) => f.etiqueta.replace('Curso ', '')).join(', ');
+    return filas;
+  },
+});
+
+dash.calc('kpis', {
+  inputs: ['titulos', 'participaciones', 'periodo'],
+  title: 'Indicadores del periodo',
+  description: 'Títulos únicos, participaciones y títulos conjuntos en el periodo y un año antes; Total sigue el filtro de nivel.',
+  fn: (titulos0, participaciones0, periodo) => {
+    const {titulos, participaciones} = vb.seg(titulos0, participaciones0);
+    const P = periodo && periodo.length ? periodo : null;
+    if (!P) return [];
+    const nivel = dash.params().nivel || '';
+    const PC = P.every((f) => f.comp_desde) ? P.map((f) => ({desde: f.comp_desde, hasta: f.comp_hasta})) : null;
+    const variacion = (a, b) => (b ? r1(Math.abs(100 * (a - b) / b)) : null);
+    const dir = (a, b) => (b === null ? null : a > b ? '▲' : a < b ? '▼' : '=');
+    const dirTxt = (a, b) => (a >= b ? 'más' : 'menos');
+    return [['Total', nivel], ['Grado', 'Grado'], ['Máster', 'Máster'], ['Doctorado', 'Doctorado']].map(([grupo, nv]) => {
+      const ok = (r) => !nv || r.nivel === nv;
+      const tA = titulos.filter((r) => ok(r) && vb.enP(r.fecha_boe, P));
+      const pA = participaciones.filter((r) => ok(r) && vb.enP(r.fecha_boe, P));
+      const conjuntos = tA.filter((r) => r.tipo === 'Conjunto').length;
+      const fila = {grupo, titulos: tA.length, participaciones: pA.length, conjuntos,
+        pct_conjuntos: tA.length ? r1(100 * conjuntos / tA.length) : null,
+        titulos_prev: null, titulos_var: null, titulos_dir: null, titulos_dir_txt: null,
+        participaciones_prev: null, participaciones_var: null, participaciones_dir: null};
+      if (PC) {
+        const tB = titulos.filter((r) => ok(r) && vb.enP(r.fecha_boe, PC)).length;
+        const pB = participaciones.filter((r) => ok(r) && vb.enP(r.fecha_boe, PC)).length;
+        Object.assign(fila, {
+          titulos_prev: tB, titulos_var: variacion(tA.length, tB), titulos_dir: dir(tA.length, tB), titulos_dir_txt: dirTxt(tA.length, tB),
+          participaciones_prev: pB, participaciones_var: variacion(pA.length, pB), participaciones_dir: dir(pA.length, pB)});
+      }
+      return fila;
+    });
+  },
+});
+
+dash.calc('evolucion', {
+  inputs: ['titulos', 'participaciones'],
+  title: 'Títulos por curso académico',
+  description: 'Títulos únicos por curso (septiembre a agosto) y nivel desde 2016-17, según la primera publicación en el BOE; sigue el filtro de nivel.',
+  fn: (titulos, participaciones) => {
+    const nivel = dash.params().nivel || '';
+    let ultima = '';
+    for (const t of titulos) if (t.fecha_boe && t.fecha_boe > ultima) ultima = t.fecha_boe;
+    const curso = (f) => { const y = Number(f.slice(0, 4)), m = Number(f.slice(5, 7)); const a = m >= 9 ? y : y - 1; return `${a}-${String(a + 1).slice(2)}`; };
+    if (!ultima) return [];
+    const ultimoCurso = curso(ultima);
+    const filas = new Map();
+    for (let a = 2016; `${a}-${String(a + 1).slice(2)}` <= ultimoCurso; a++) {
+      const c = `${a}-${String(a + 1).slice(2)}`;
+      filas.set(c, {curso: c, 'Grado': 0, 'Máster': 0, 'Doctorado': 0, total: 0, completo: c === ultimoCurso && ultima < `${a + 1}-08-31` ? 'no' : 'sí'});
+    }
+    for (const t of vb.seg(titulos, participaciones).titulos) {
+      if (!t.fecha_boe || (nivel && t.nivel !== nivel)) continue;
+      const f = filas.get(curso(t.fecha_boe));
+      if (!f || !(t.nivel in f)) continue;
+      f[t.nivel] += 1; f.total += 1;
+    }
+    return [...filas.values()];
+  },
+});
+
+dash.calc('ranking', {
+  inputs: ['titulos', 'participaciones', 'periodo'],
+  title: 'Participaciones por universidad',
+  description: 'Participaciones en títulos nuevos del periodo por universidad, individuales y conjuntos; sigue los filtros de nivel y naturaleza.',
+  fn: (titulos, participaciones0, periodo) => {
+    const P = periodo && periodo.length ? periodo : null;
+    if (!P) return [];
+    const {nivel = '', naturaleza = ''} = dash.params();
+    const s = vb.seg(titulos, participaciones0), participaciones = s.parTit;
+    const m = new Map();
+    for (const r of participaciones) {
+      if (!vb.enP(r.fecha_boe, P)) continue;
+      if (nivel && r.nivel !== nivel) continue;
+      if (naturaleza && r.naturaleza !== naturaleza) continue;
+      const f = m.get(r.universidad) || {universidad: r.universidad, naturaleza: r.naturaleza || '', propios: 0, conjuntos: 0, total: 0, puesto: 0, coincide: !s.buscadas || s.buscadas.has(r.universidad)};
+      if (r.tipo === 'Conjunto') f.conjuntos += 1; else f.propios += 1;
+      f.total += 1;
+      m.set(r.universidad, f);
+    }
+    const filas = [...m.values()].sort((a, b) => b.total - a.total || a.universidad.localeCompare(b.universidad, 'es'));
+    filas.forEach((f) => { f.puesto = 1 + filas.filter((g) => g.total > f.total).length; });
+    return filas;
+  },
+});
+
+dash.calc('tematica', {
+  inputs: ['titulos', 'periodo', 'participaciones'],
+  title: 'Títulos por clasificación temática',
+  description: 'Títulos únicos del periodo por ISCED amplio y específico, o por rama y campo de estudio del RUCT; sigue el filtro de nivel. Sin los no clasificados.',
+  fn: (titulos0, periodo, participaciones) => {
+    const titulos = vb.seg(titulos0, participaciones).titulos;
+    const P = periodo && periodo.length ? periodo : null;
+    if (!P) return [];
+    const {nivel = '', marco = 'rama'} = dash.params();
+    const m = new Map();
+    for (const t of titulos) {
+      if (!vb.enP(t.fecha_boe, P) || (nivel && t.nivel !== nivel)) continue;
+      const grupo = marco === 'rama' ? t.rama : t.isced_amplio;
+      const subgrupo = marco === 'rama' ? (t.campo_estudio || 'Sin campo de estudio (RUCT)') : t.isced_especifico;
+      if (!grupo || !subgrupo) continue;
+      const k = `${grupo}|${subgrupo}`;
+      const f = m.get(k) || {grupo, subgrupo, titulos: 0};
+      f.titulos += 1; m.set(k, f);
+    }
+    return [...m.values()].sort((a, b) => b.titulos - a.titulos);
+  },
+});
+
+dash.calc('tematica_resumen', {
+  inputs: ['titulos', 'periodo', 'participaciones'],
+  title: 'Cobertura de la clasificación',
+  description: 'Títulos del periodo, cuántos no tienen clasificación en el marco elegido y cuántos ISCED son forzados.',
+  fn: (titulos0, periodo, participaciones) => {
+    const titulos = vb.seg(titulos0, participaciones).titulos;
+    const P = periodo && periodo.length ? periodo : null;
+    if (!P) return [];
+    const {nivel = '', marco = 'rama'} = dash.params();
+    let total = 0, sin = 0, forzados = 0;
+    for (const t of titulos) {
+      if (!vb.enP(t.fecha_boe, P) || (nivel && t.nivel !== nivel)) continue;
+      total += 1;
+      if (marco === 'rama' ? !t.rama : !t.isced_amplio) sin += 1;
+      if (t.isced_origen === 'Forzado') forzados += 1;
+    }
+    return [{total, sin_clasificar: sin, forzados}];
+  },
+});
+dash.calc('listado', {
+  inputs: ['titulos', 'periodo', 'participaciones'],
+  title: 'Listado de títulos',
+  description: 'Títulos únicos del periodo, también los sin clasificar, filtrados por el nivel y por el rectángulo o grupo elegido; los más recientes primero.',
+  fn: (titulos0, periodo, participaciones) => {
+    const titulos = vb.seg(titulos0, participaciones).titulos;
+    const P = periodo && periodo.length ? periodo : null;
+    if (!P) return [];
+    const {nivel = '', marco = 'rama'} = dash.params();
+    const selG = vb.lista('sel_g'), selS = vb.lista('sel_s');
+    const filas = [];
+    for (const t of titulos) {
+      if (!vb.enP(t.fecha_boe, P) || (nivel && t.nivel !== nivel)) continue;
+      const grupo = marco === 'rama' ? t.rama : t.isced_amplio;
+      const subgrupo = marco === 'rama' ? (t.campo_estudio || 'Sin campo de estudio (RUCT)') : t.isced_especifico;
+      if ((selG.length || selS.length) && !selG.includes(grupo) && !selS.includes(`${grupo}›${subgrupo}`)) continue;
+      filas.push({codigo: t.codigo, titulo: t.titulo, nivel: t.nivel, fecha_boe: t.fecha_boe, enlace_boe: t.enlace_boe, universidades_lista: t.universidades_lista, grupo, subgrupo});
+    }
+    return filas.sort((a, b) => (a.fecha_boe < b.fecha_boe ? 1 : a.fecha_boe > b.fecha_boe ? -1 : a.codigo.localeCompare(b.codigo)));
+  },
+});
+
+dash.calc('listado_resumen', {
+  inputs: ['listado', 'titulos', 'participaciones'],
+  title: 'Resumen del listado',
+  description: 'Selección activa, títulos que la cumplen y títulos mostrados.',
+  fn: (listado, titulos, participaciones) => {
+    const lim = dash.params().lim || '100';
+    const items = [...vb.lista('sel_g').map((g) => `${g} (todo el grupo)`), ...vb.lista('sel_s').map((x) => x.replace('›', ' › '))];
+    const base = items.length ? items.join('; ') : 'todos los títulos del periodo';
+    const s = vb.seg(titulos, participaciones);
+    const uni = s.uni.join(', ');
+    const partes = [uni, s.qt ? `títulos que contienen «${s.qt}»` : '', base].filter(Boolean);
+    const etiqueta = partes.join(' — ');
+    return [{etiqueta, n: listado.length, mostrados: Math.min(listado.length, Number(lim) || 100)}];
+  },
+});
+</script>
+
+<script>
+// Controles: solo escuchan y fijan su valor.
+const CTL = [['#f-periodo', 'periodo', 'serie'], ['#f-nivel', 'nivel', ''], ['#f-naturaleza', 'naturaleza', ''], ['#f-top', 'top', '20'], ['#f-marco', 'marco', 'rama']];
+for (const [sel, name] of CTL) {
+  document.querySelectorAll(sel).forEach((el) => el.addEventListener('change', () => dash.setParams(
+    name === 'marco' ? {marco: el.value || null, sel_g: null, sel_s: null, lim: null} : {[name]: el.value || null})));
+}
+document.querySelectorAll('#sel-quitar').forEach((b) => b.addEventListener('click', () => dash.setParams({sel_g: null, sel_s: null, lim: null})));
+document.querySelectorAll('#lista-mas').forEach((b) => b.addEventListener('click', () => dash.setParams({lim: String(Number(dash.params().lim || 100) + 100)})));
+document.querySelectorAll('#uni-quitar').forEach((b) => b.addEventListener('click', () => dash.setParams(vb.lista('uni').length ? {uni: null, sel_g: null, sel_s: null, lim: null} : {qu: null, sel_g: null, sel_s: null, lim: null})));
+document.querySelectorAll('#tit-quitar').forEach((b) => b.addEventListener('click', () => dash.setParams({qt: null, sel_g: null, sel_s: null, lim: null})));
+// Buscadores: esperan un instante tras la última tecla para no recalcular la página en cada letra.
+for (const [sel, name] of [['#q-tit', 'qt'], ['#q-uni', 'qu']]) {
+  document.querySelectorAll(sel).forEach((el) => {
+    let t = 0;
+    const aplicar = () => { clearTimeout(t); const v = el.value.trim(); dash.setParams(name === 'qu' ? {qu: v || null, uni: null, sel_g: null, sel_s: null, lim: null} : {qt: v || null, sel_g: null, sel_s: null, lim: null}); };
+    el.addEventListener('input', () => { clearTimeout(t); t = setTimeout(aplicar, 250); });
+    el.addEventListener('keydown', (e) => { if (e.key === 'Enter') { e.preventDefault(); aplicar(); } });
+    el.addEventListener('search', aplicar);
+  });
+}
+document.querySelectorAll('[data-sw]').forEach((el) => { el.style.background = dash.colors[Number(el.dataset.sw)]; });
+
+dash.onData(() => {
+  const pr = dash.params();
+  for (const [sel, name, def] of CTL) {
+    document.querySelectorAll(sel).forEach((el) => { if (document.activeElement !== el) { const v = String(pr[name] ?? def); el.value = v.includes('|') ? '__varios' : v; } });
+  }
+  const P = dash.data('periodo');
+  const comp = P.status === 'ok' && P.data.length > 0 && P.data.every((r) => !!r.comp_desde);
+  const varios = P.status === 'ok' && P.data.length > 1;
+  document.querySelectorAll('[data-uno]').forEach((el) => { el.hidden = varios; });
+  document.querySelectorAll('[data-varios]').forEach((el) => { el.hidden = !varios; });
+  document.querySelectorAll('#f-periodo option[value="__varios"]').forEach((el) => { el.textContent = `${vb.lista('periodo').length} cursos seleccionados`; });
+  document.querySelectorAll('[data-comp]').forEach((el) => { el.hidden = !comp; });
+  document.querySelectorAll('[data-nocomp]').forEach((el) => { el.hidden = comp; });
+  document.querySelectorAll('.vb-niveles').forEach((el) => el.classList.toggle('sin-comp', !comp));
+  document.querySelectorAll('#nota-forzados').forEach((el) => { el.hidden = (pr.marco || 'rama') !== 'isced'; });
+  document.querySelectorAll('#nota-campo').forEach((el) => { el.hidden = (pr.marco || 'rama') !== 'rama'; });
+  document.querySelectorAll('#sel-quitar').forEach((el) => { el.hidden = !(pr.sel_g || pr.sel_s); });
+  for (const [sel, name] of [['#q-tit', 'qt'], ['#q-uni', 'qu']]) {
+    document.querySelectorAll(sel).forEach((el) => { if (document.activeElement !== el) el.value = pr[name] || ''; });
+  }
+  const T = dash.data('titulos'), PA = dash.data('participaciones');
+  const sg = T.status === 'ok' && PA.status === 'ok' ? vb.seg(T.data, PA.data) : null;
+  const unis = sg ? sg.uni : vb.lista('uni');
+  const qtAct = sg ? sg.qt : '';
+  document.querySelectorAll('#q-tit-msg').forEach((el) => { el.hidden = !(pr.qt || '').trim() || !sg || sg.nTit === null; });
+  document.querySelectorAll('#q-uni-msg').forEach((el) => { el.hidden = !(pr.qu || '').trim() || !sg || sg.nUni === null; });
+  document.querySelectorAll('#nota-uni').forEach((el) => { el.hidden = !unis.length && !qtAct; });
+  document.querySelectorAll('#tit-activo').forEach((el) => { el.hidden = !qtAct; });
+  document.querySelectorAll('#uni-activo').forEach((el) => { el.hidden = !unis.length; });
+  document.querySelectorAll('#uni-nombre').forEach((el) => { el.textContent = unis.length > 1 ? `${unis.length} universidades: ${unis.join(', ')}` : (unis[0] || ''); el.title = unis.join(', '); });
+  document.querySelectorAll('#uni-quitar').forEach((el) => { el.setAttribute('aria-label', unis.length ? `Quitar el filtro de universidad: ${unis.join(', ')}` : 'Quitar el filtro de universidad'); });
+  const LR = dash.data('listado_resumen');
+  const hayMas = LR.status === 'ok' && !!LR.data[0] && LR.data[0].mostrados < LR.data[0].n;
+  document.querySelectorAll('#lista-mas').forEach((el) => { el.hidden = !hayMas; });
+});
+
+// Valores sueltos: cada elemento dice su fuente, campo y fila.
+dash.draw('v', (el) => {
+  const d = dash.data(el.dataset.source);
+  if (d.status !== 'loading') el.classList.remove('dash-skeleton');
+  if (d.status !== 'ok' || !Array.isArray(d.data) || !d.data.length) { el.textContent = '—'; return; }
+  let fila = d.data[Number(el.dataset.row || 0)];
+  if (el.dataset.where) {
+    const [k, v] = el.dataset.where.split('=').map(decodeURIComponent);
+    fila = d.data.find((r) => String(r[k]) === v);
+  }
+  el.textContent = fila ? vb.fmt(fila[el.dataset.field], el.dataset.fmt) : '—';
+});
+
+// Textos de los buscadores: avisos de coincidencias, filtro activo y nota de la cabecera.
+dash.draw('busq', (el) => {
+  const T = dash.data('titulos'), PA = dash.data('participaciones');
+  if (T.status !== 'ok' || PA.status !== 'ok') return;
+  const s = vb.seg(T.data, PA.data), pr = dash.params(), k = el.dataset.k;
+  const aviso = (q, n, unidad) => (n ? `${vb.fInt(n)} ${unidad} coinciden con «${q}»: la página se filtra por ellos.` : `Ninguna coincidencia con «${q}»: no se filtra.`);
+  if (k === 'msg-tit') el.textContent = s.nTit === null ? '' : aviso((pr.qt || '').trim(), s.nTit, 'títulos');
+  else if (k === 'msg-uni') el.textContent = s.nUni === null ? '' : aviso((pr.qu || '').trim(), s.nUni, 'universidades');
+  else if (k === 'tit') el.textContent = s.qt ? `«${s.qt}»` : '';
+  else if (k === 'nota') {
+    const partes = [];
+    if (s.uni.length) partes.push(`${s.uni.length > 1 ? 'Universidades' : 'Universidad'}: ${s.uni.join('; ')}.`);
+    if (s.qt) partes.push(`Títulos que contienen «${s.qt}».`);
+    el.textContent = partes.join(' ');
+  }
+});
+</script>
+
+<script>
+// Evolución por curso: barras apiladas por nivel.
+dash.draw('evolucion', (el) => {
+  const d = dash.data('evolucion');
+  if (vb.fallo(el, d, 'No se pudo calcular la serie por curso.')) return;
+  const rows = d.data, nivel = dash.params().nivel || '';
+  const keys = nivel ? [nivel] : vb.NIVELES;
+  const W = el.clientWidth || 600, H = 300, m = {t: 20, r: 4, b: W < 460 ? 44 : 26, l: 44};
+  const x = d3.scaleBand().domain(rows.map((r) => r.curso)).range([m.l, W - m.r]).padding(0.22);
+  const ymax = d3.max(rows, (r) => d3.sum(keys, (k) => r[k])) || 1;
+  const y = d3.scaleLinear().domain([0, ymax]).nice().range([H - m.b, m.t]);
+  el.replaceChildren();
+  const svg = d3.select(el).append('svg').attr('width', W).attr('height', H).attr('role', 'img')
+    .attr('aria-label', 'Barras apiladas de títulos nuevos por curso académico y nivel desde 2016-17');
+  svg.append('g').attr('class', 'grid').selectAll('line').data(y.ticks(5)).join('line')
+    .attr('x1', m.l).attr('x2', W - m.r).attr('y1', (v) => y(v)).attr('y2', (v) => y(v));
+  svg.append('g').attr('class', 'axis').attr('transform', `translate(${m.l},0)`)
+    .call(d3.axisLeft(y).ticks(5).tickSize(0).tickFormat(vb.fInt)).call((g) => g.select('.domain').remove());
+  const corto = W < 620;
+  svg.append('g').attr('class', 'axis').attr('transform', `translate(0,${H - m.b})`)
+    .call(d3.axisBottom(x).tickSize(0).tickPadding(8).tickFormat((c) => (corto ? c.slice(2) : c)))
+    .call((g) => { if (W < 460) g.selectAll('text').attr('text-anchor', 'end').attr('transform', 'translate(-4,2) rotate(-45)'); });
+  const aCurso = (p) => { const mc = /^c(\d{4})$/.exec(p); const y = mc ? Number(mc[1]) : p === 'curso2526' ? 2025 : p === 'curso2627' ? 2026 : 0; return y ? `${y}-${String(y + 1).slice(2)}` : ''; };
+  const sel = vb.lista('periodo').map(aCurso).filter(Boolean);
+  const aParam = (c) => { const y = Number(c.slice(0, 4)); return y === 2025 ? 'curso2526' : y === 2026 ? 'curso2627' : `c${y}`; };
+  const elegir = (c, e) => {
+    const multi = e.ctrlKey || e.metaKey;
+    const nuevo = multi ? (sel.includes(c) ? sel.filter((x) => x !== c) : [...sel, c]) : (sel.length === 1 && sel[0] === c ? [] : [c]);
+    dash.setParams({periodo: nuevo.length ? nuevo.map(aParam).join('|') : null, lim: null});
+  };
+  const serie = d3.stack().keys(keys)(rows);
+  svg.append('g').selectAll('g').data(serie).join('g')
+    .style('fill', (s) => dash.colors[vb.NIVELES.indexOf(s.key)])
+    .selectAll('rect').data((s) => s).join('rect')
+    .attr('x', (p) => x(p.data.curso)).attr('width', x.bandwidth())
+    .attr('y', (p) => y(p[1])).attr('height', (p) => Math.max(0, y(p[0]) - y(p[1])))
+    .style('opacity', (p) => (sel.length && !sel.includes(p.data.curso) ? 0.3 : 1));
+  const tot = (r) => d3.sum(keys, (k) => r[k]);
+  if (x.bandwidth() >= 22) {
+    svg.append('g').selectAll('text').data(rows).join('text').attr('class', 'lbl')
+      .attr('x', (r) => x(r.curso) + x.bandwidth() / 2).attr('y', (r) => y(tot(r)) - 5)
+      .attr('text-anchor', 'middle').text((r) => vb.fInt(tot(r)));
+  }
+  const tip = vb.tip(el);
+  svg.append('g').selectAll('rect').data(rows).join('rect')
+    .attr('x', (r) => x(r.curso) - (x.step() - x.bandwidth()) / 2).attr('width', x.step())
+    .attr('y', m.t).attr('height', H - m.b - m.t).style('fill', 'transparent').attr('class', 'clic')
+    .attr('role', 'button').attr('tabindex', 0)
+    .attr('aria-label', (r) => `Curso ${r.curso}: ${vb.fInt(tot(r))} títulos. Filtrar la página por este curso`)
+    .on('click', (e, r) => elegir(r.curso, e))
+    .on('keydown', (e, r) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); elegir(r.curso, e); } })
+    .on('pointermove', (e, r) => tip.show(e, `Curso ${r.curso}${r.completo === 'no' ? ' (en marcha)' : ''}`,
+      [...keys.map((k) => `${k}: ${vb.fInt(r[k])}`), `Total: ${vb.fInt(tot(r))}`, sel.includes(r.curso) ? 'Ctrl + clic para quitarlo de la selección' : 'Pulsa para filtrar · Ctrl + clic para añadir']))
+    .on('pointerleave', () => tip.hide());
+});
+</script>
+
+<script>
+// Ranking de universidades: barras horizontales apiladas.
+dash.draw('ranking', (el) => {
+  const d = dash.data('ranking');
+  if (vb.fallo(el, d, 'No se pudo calcular el ranking.')) return;
+  const top = Number(dash.params().top || 20);
+  const rows = d.data.filter((r) => r.coincide).slice(0, top);
+  if (!rows.length) { const p = document.createElement('p'); p.className = 'vb-nota'; p.textContent = 'Ninguna universidad coincidente tiene títulos nuevos con esta selección.'; el.replaceChildren(p); el.style.minHeight = '0'; return; }
+  const W = el.clientWidth || 600, fila = 24, m = {t: 4, r: 44, b: 4};
+  const H = rows.length * fila + m.t + m.b;
+  el.replaceChildren();
+  const svg = d3.select(el).append('svg').attr('width', W).attr('height', H).attr('role', 'img')
+    .attr('aria-label', `Las ${rows.length} universidades con más participaciones en títulos nuevos del periodo`);
+  const uni = vb.lista('uni');
+  const op = (r) => (uni.length && !uni.includes(r.universidad) ? 0.3 : 1);
+  const elegir = (u, e) => {
+    const multi = e.ctrlKey || e.metaKey;
+    const nuevo = multi ? (uni.includes(u) ? uni.filter((x) => x !== u) : [...uni, u]) : (uni.length === 1 && uni[0] === u ? [] : [u]);
+    dash.setParams({uni: nuevo.length ? nuevo.join('|') : null, sel_g: null, sel_s: null, lim: null});
+  };
+  const maxLbl = Math.max(90, Math.min(W * 0.42, 300));
+  const labels = svg.append('g').selectAll('text').data(rows).join('text')
+    .attr('class', 'lbl')
+    .attr('y', (r, i) => m.t + i * fila + fila / 2).attr('dy', '0.35em').text((r) => r.universidad);
+  let ancho = 0;
+  labels.each(function () {
+    let t = this.textContent;
+    while (this.getComputedTextLength() > maxLbl && t.length > 4) { t = t.slice(0, -2); this.textContent = `${t}…`; }
+    ancho = Math.max(ancho, this.getComputedTextLength());
+  });
+  const l = ancho + 10;
+  labels.attr('x', l - 8).attr('text-anchor', 'end').style('opacity', op);
+  const x = d3.scaleLinear().domain([0, d3.max(rows, (r) => r.total) || 1]).range([l, W - m.r]);
+  const g = svg.append('g');
+  const y0 = (i) => m.t + i * fila + 4, h = fila - 8;
+  g.selectAll('rect.p').data(rows).join('rect').attr('class', 'p')
+    .attr('x', l).attr('y', (r, i) => y0(i)).attr('height', h)
+    .attr('width', (r) => Math.max(0, x(r.propios) - l)).style('fill', dash.colors[0]).style('opacity', op);
+  g.selectAll('rect.c').data(rows).join('rect').attr('class', 'c')
+    .attr('x', (r) => x(r.propios)).attr('y', (r, i) => y0(i)).attr('height', h)
+    .attr('width', (r) => Math.max(0, x(r.total) - x(r.propios))).style('fill', dash.colors[1]).style('opacity', op);
+  g.selectAll('text').data(rows).join('text').attr('class', 'lbl')
+    .attr('x', (r) => x(r.total) + 5).attr('y', (r, i) => m.t + i * fila + fila / 2).attr('dy', '0.35em')
+    .text((r) => vb.fInt(r.total)).style('opacity', op);
+  const tip = vb.tip(el);
+  svg.append('g').selectAll('rect').data(rows).join('rect')
+    .attr('x', 0).attr('width', W).attr('y', (r, i) => m.t + i * fila).attr('height', fila).style('fill', 'transparent').attr('class', 'clic')
+    .attr('role', 'button').attr('tabindex', 0)
+    .attr('aria-label', (r) => `${r.universidad}: ${vb.fInt(r.total)} participaciones. Filtrar la página por esta universidad`)
+    .on('click', (e, r) => elegir(r.universidad, e))
+    .on('keydown', (e, r) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); elegir(r.universidad, e); } })
+    .on('pointermove', (e, r) => tip.show(e, `${r.puesto}. ${r.universidad}`, [
+      `Títulos individuales: ${vb.fInt(r.propios)}`, `En títulos conjuntos: ${vb.fInt(r.conjuntos)}`,
+      `Total participaciones: ${vb.fInt(r.total)}`, `Naturaleza: ${r.naturaleza || 'sin dato'}`,
+      uni.includes(r.universidad) ? 'Ctrl + clic para quitarla de la selección' : 'Pulsa para filtrar · Ctrl + clic para añadir']))
+    .on('pointerleave', () => tip.hide());
+  el.style.minHeight = `${H}px`;
+});
+</script>
+
+<script>
+// Listado de títulos del mapa temático.
+dash.draw('listado', (tb) => {
+  const d = dash.data('listado');
+  const una = (txt) => {
+    const tr = document.createElement('tr'), td = document.createElement('td');
+    td.colSpan = 5; td.textContent = txt; tr.appendChild(td); tb.replaceChildren(tr);
+  };
+  if (d.status === 'error') { una('No se pudo calcular el listado.'); return; }
+  if (d.status !== 'ok') { una('—'); return; }
+  if (!d.data.length) { una('No hay títulos con esta selección.'); return; }
+  const lim = Number(dash.params().lim || 100);
+  const filas = d.data.slice(0, lim).map((r) => {
+    const tr = document.createElement('tr');
+    const celdas = [[r.codigo, ''], [r.titulo, 't'], [r.nivel, ''], [vb.fFecha(r.fecha_boe), 'f'], [r.universidades_lista, 'u']];
+    for (const [txt, cls] of celdas) {
+      const td = document.createElement('td');
+      if (cls) td.className = cls;
+      if (cls === 'f' && r.fecha_boe && /^https:\/\/www\.boe\.es\//.test(r.enlace_boe || '')) {
+        const a = document.createElement('a');
+        a.href = r.enlace_boe; a.target = '_blank'; a.rel = 'noopener noreferrer'; a.textContent = txt;
+        a.title = 'Abrir la publicación en el BOE';
+        td.appendChild(a);
+      } else td.textContent = txt || '—';
+      tr.appendChild(td);
+    }
+    return tr;
+  });
+  tb.replaceChildren(...filas);
+});
+</script>
+
+<script>
+// Mapa temático: treemap de dos niveles.
+dash.draw('tematica', (el) => {
+  const d = dash.data('tematica');
+  if (vb.fallo(el, d, 'No se pudo calcular la distribución temática.')) return;
+  const rows = d.data;
+  const selG = vb.lista('sel_g'), selS = vb.lista('sel_s');
+  const hay = selG.length + selS.length > 0;
+  const par = (g, s) => `${g}›${s}`;
+  const marcado = (g, s) => selG.includes(g) || selS.includes(par(g, s));
+  const elegir = (g, s, e) => {
+    const multi = e.ctrlKey || e.metaKey;
+    const esG = !s, k = esG ? g : par(g, s);
+    const pres = (esG ? selG : selS).includes(k);
+    const nG = multi ? [...selG] : [], nS = multi ? [...selS] : [];
+    const dest = esG ? nG : nS;
+    if (multi) { if (pres) dest.splice(dest.indexOf(k), 1); else dest.push(k); }
+    else if (!(pres && selG.length + selS.length === 1)) dest.push(k);
+    dash.setParams({sel_g: nG.length ? nG.join('|') : null, sel_s: nS.length ? nS.join('|') : null, lim: null});
+  };
+  const W = el.clientWidth || 600, H = Math.round(Math.max(320, Math.min(460, W * 0.6)));
+  const total = d3.sum(rows, (r) => r.titulos);
+  const grupos = d3.groups(rows, (r) => r.grupo).sort((a, b) => d3.sum(b[1], (r) => r.titulos) - d3.sum(a[1], (r) => r.titulos));
+  const color = new Map(grupos.map(([g], i) => [g, dash.colors[i % dash.colors.length]]));
+  const root = d3.hierarchy({children: grupos.map(([g, hijos]) => ({name: g, children: hijos.map((h) => ({name: h.subgrupo, grupo: g, value: h.titulos}))}))})
+    .sum((n) => n.value || 0).sort((a, b) => b.value - a.value);
+  d3.treemap().size([W, H]).paddingOuter(2).paddingTop(18).paddingInner(2).round(true)(root);
+  el.replaceChildren();
+  const svg = d3.select(el).append('svg').attr('width', W).attr('height', H).attr('role', 'img')
+    .attr('aria-label', 'Mapa de rectángulos con el número de títulos nuevos por clasificación temática');
+  const gs = svg.selectAll('g.grp').data(root.children || []).join('g').attr('class', 'grp');
+  gs.append('rect').attr('x', (n) => n.x0).attr('y', (n) => n.y0).attr('width', (n) => n.x1 - n.x0).attr('height', (n) => n.y1 - n.y0)
+    .style('fill', 'none').style('stroke', (n) => color.get(n.data.name)).style('stroke-width', (n) => (selG.includes(n.data.name) ? 2 : 1));
+  gs.append('rect').attr('class', 'clic').attr('x', (n) => n.x0).attr('y', (n) => n.y0).attr('width', (n) => n.x1 - n.x0).attr('height', 18)
+    .style('fill', 'transparent').attr('role', 'button').attr('tabindex', 0)
+    .attr('aria-label', (n) => `Filtrar el listado por ${n.data.name}`)
+    .on('click', (e, n) => elegir(n.data.name, '', e))
+    .on('keydown', (e, n) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); elegir(n.data.name, '', e); } });
+  gs.append('text').attr('class', 'lbl-strong').style('pointer-events', 'none').attr('x', (n) => n.x0 + 4).attr('y', (n) => n.y0 + 13)
+    .text((n) => `${n.data.name} · ${vb.fInt(n.value)}`)
+    .each(function (n) {
+      const max = n.x1 - n.x0 - 8; let t = this.textContent;
+      while (this.getComputedTextLength() > max && t.length > 3) { t = t.slice(0, -2); this.textContent = `${t}…`; }
+      if (max < 24) this.textContent = '';
+    });
+  const hojas = svg.selectAll('g.hoja').data(root.leaves()).join('g').attr('class', 'hoja clic')
+    .attr('role', 'button').attr('tabindex', 0)
+    .attr('aria-label', (n) => `${n.data.grupo}: ${n.data.name}, ${vb.fInt(n.value)} títulos. Filtrar el listado`)
+    .on('click', (e, n) => elegir(n.data.grupo, n.data.name, e))
+    .on('keydown', (e, n) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); elegir(n.data.grupo, n.data.name, e); } });
+  hojas.append('rect').attr('x', (n) => n.x0).attr('y', (n) => n.y0).attr('width', (n) => n.x1 - n.x0).attr('height', (n) => n.y1 - n.y0)
+    .style('fill', (n) => color.get(n.data.grupo))
+    .style('fill-opacity', (n) => (!hay || marcado(n.data.grupo, n.data.name) ? 1 : 0.15))
+    .style('stroke', (n) => (selS.includes(par(n.data.grupo, n.data.name)) ? color.get(n.data.grupo) : 'none'))
+    .style('stroke-width', 2);
+  const tinta = (n) => { if (hay && !marcado(n.data.grupo, n.data.name)) return '#111'; const c = d3.rgb(color.get(n.data.grupo)); return (0.299 * c.r + 0.587 * c.g + 0.114 * c.b) / 255 > 0.6 ? '#111' : '#fff'; };
+  hojas.append('text').attr('class', 'lbl').style('fill', tinta).attr('x', (n) => n.x0 + 4).attr('y', (n) => n.y0 + 14)
+    .text((n) => n.data.name)
+    .each(function (n) {
+      const max = n.x1 - n.x0 - 8; let t = this.textContent;
+      if (n.y1 - n.y0 < 30 || max < 30) { this.textContent = ''; return; }
+      while (this.getComputedTextLength() > max && t.length > 3) { t = t.slice(0, -2); this.textContent = `${t}…`; }
+    });
+  hojas.append('text').style('fill', tinta).attr('x', (n) => n.x0 + 4).attr('y', (n) => n.y0 + 28)
+    .text((n) => (n.y1 - n.y0 >= 34 && n.x1 - n.x0 >= 30 ? vb.fInt(n.value) : ''));
+  const tip = vb.tip(el);
+  hojas.on('pointermove', (e, n) => tip.show(e, n.data.name, [n.data.grupo, `${vb.fInt(n.value)} títulos (${vb.f1(100 * n.value / total)} % de los clasificados)`, 'Pulsa para filtrar el listado · Ctrl + clic para añadir']))
+    .on('pointerleave', () => tip.hide());
+  gs.select('rect.clic').on('pointermove', (e, n) => tip.show(e, n.data.name, [`${vb.fInt(n.value)} títulos`, 'Pulsa para filtrar el listado']))
+    .on('pointerleave', () => tip.hide());
+  el.style.minHeight = `${H}px`;
+});
+</script>
+<script>
+// Portada y relato con scroll. Reutiliza los datos ya cargados por dash.
+{
+  const C = {Grado: '#2340d8', Máster: '#ef4a2b', Doctorado: '#f2b400'}, OFF = '#dcdcdc';
+  const NIV = ['Grado', 'Máster', 'Doctorado'];
+  const quieto = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const miles = (n) => String(n).replace(/\B(?=(\d{3})+(?!\d))/g, '.');
+  const curso = (f) => { const y = +f.slice(0, 4), m = +f.slice(5, 7); return m >= 9 ? y : y - 1; };
+  const CORTO = {'Negocios, administración y derecho': 'Negocios', 'Salud y servicios sociales': 'Salud', 'Mecánica, electrónica y otra formación técnica; industria y construcción': 'Ingeniería', 'Ciencias sociales, periodismo y documentación': 'C. sociales', 'Artes, humanidades y lenguas': 'Artes', 'Ciencias naturales, químicas, físicas y matemáticas': 'Ciencias', 'Educación': 'Educación', 'Tecnologías de la información y las comunicaciones (TIC)': 'TIC', 'Servicios': 'Servicios', 'Agricultura, ganadería, pesca, silvicultura y veterinaria': 'Agro', '': 'Sin ámbito'};
+  let hecho = false;
+  dash.onData(() => {
+    if (hecho) return;
+    const t = dash.data('titulos'), p = dash.data('participaciones');
+    if (t.status !== 'ok' || p.status !== 'ok') return;
+    hecho = true;
+    const vistos = new Map();
+    for (const r of t.data) if (r.fecha_boe >= '2016-09-01' && !vistos.has(r.codigo)) vistos.set(r.codigo, r);
+    const U = [...vistos.values()].sort((a, b) => a.fecha_boe < b.fecha_boe ? -1 : 1)
+      .map((r) => ({nivel: r.nivel, fecha: r.fecha_boe, curso: curso(r.fecha_boe), conj: r.tipo === 'Conjunto', amplio: r.isced_amplio || ''}));
+    portada(U);
+    relato(U, p.data);
+  });
+
+  function portada(U) {
+    const el = document.getElementById('cifra'), n = U.length, t0 = performance.now();
+    document.getElementById('cifra-txt').textContent = 'títulos oficiales nuevos publicados en el BOE desde septiembre de 2016';
+    const paso = (t) => { const k = quieto ? 1 : Math.min(1, (t - t0) / 1400); el.textContent = miles(Math.round(n * (1 - (1 - k) ** 3))); if (k < 1) requestAnimationFrame(paso); };
+    requestAnimationFrame(paso);
+    const cv = document.getElementById('codigo');
+    const pinta = () => {
+      const r = devicePixelRatio || 1, W = cv.clientWidth, H = cv.clientHeight;
+      cv.width = W * r; cv.height = H * r;
+      const g = cv.getContext('2d'); g.scale(r, r);
+      U.forEach((u, i) => { g.fillStyle = C[u.nivel] || '#999'; g.fillRect(i / U.length * W, 0, Math.max(1, W / U.length), H); });
+    };
+    const MES = ['ene', 'feb', 'mar', 'abr', 'may', 'jun', 'jul', 'ago', 'sep', 'oct', 'nov', 'dic'];
+    const fecha = (f) => `${+f.slice(8, 10)} ${MES[+f.slice(5, 7) - 1]} ${f.slice(0, 4)}`;
+    const ejes = document.getElementById('anios'), marca = document.getElementById('cod-marca'), tip = document.getElementById('cod-tip');
+    const anios = () => { // marca donde empieza cada año natural; oculta etiquetas que no caben
+      const W = cv.clientWidth; let prev = U[0].fecha.slice(0, 4), ult = -99, html = '';
+      U.forEach((u, i) => { const y = u.fecha.slice(0, 4); if (y === prev) return; prev = y; const x = i / U.length * W;
+        html += `<span style="left:${x}px"></span>` + (x - ult >= 38 ? `<b style="left:${x}px">${y}</b>` : ''); if (x - ult >= 38) ult = x; });
+      ejes.innerHTML = html;
+    };
+    const muestra = (e) => {
+      const W = cv.clientWidth, n = U.length, x = e.clientX - cv.getBoundingClientRect().left;
+      const i = Math.min(n - 1, Math.max(0, Math.floor(x / W * n))), f = U[i].fecha;
+      let a = i, b = i; while (a > 0 && U[a - 1].fecha === f) a--; while (b < n - 1 && U[b + 1].fecha === f) b++;
+      const cnt = {}; for (let k = a; k <= b; k++) cnt[U[k].nivel] = (cnt[U[k].nivel] || 0) + 1;
+      const nom = {Grado: ['grado', 'grados'], Máster: ['máster', 'másteres'], Doctorado: ['doctorado', 'doctorados']};
+      const tot = b - a + 1;
+      tip.innerHTML = `<small>Publicados en el BOE el</small><strong>${fecha(f)}</strong><p>${tot} título${tot > 1 ? 's' : ''} nuevo${tot > 1 ? 's' : ''}</p>` +
+        NIV.filter((k) => cnt[k]).map((k) => `<span><i style="background:${C[k]}"></i>${cnt[k]} ${nom[k][cnt[k] > 1 ? 1 : 0]}</span>`).join('');
+      marca.hidden = tip.hidden = false;
+      marca.style.left = `${a / n * W - 2}px`; marca.style.width = `${tot / n * W + 4}px`; marca.style.height = `${cv.clientHeight + 12}px`;
+      const tw = tip.offsetWidth; tip.style.left = `${Math.min(Math.max(0, x - tw / 2), W - tw)}px`; tip.style.bottom = `${ejes.offsetHeight + cv.clientHeight + 14}px`;
+    };
+    const oculta = () => { marca.hidden = tip.hidden = true; };
+    cv.addEventListener('pointermove', muestra);
+    cv.addEventListener('pointerdown', muestra);
+    cv.addEventListener('pointerleave', (e) => { if (e.pointerType === 'mouse') oculta(); });
+    document.addEventListener('pointerdown', (e) => { if (e.target !== cv) oculta(); });
+    pinta(); anios(); new ResizeObserver(() => { pinta(); anios(); oculta(); }).observe(cv);
+  }
+
+  function relato(U, P) {
+    const svg = d3.select('#unidades'), cursos = d3.range(2016, 2027);
+    const ambitos = d3.groups(U, (u) => u.amplio).sort((a, b) => (a[0] === '') - (b[0] === '') || b[1].length - a[1].length).map((d) => d[0]);
+    const orden = (u) => NIV.indexOf(u.nivel);
+    const porCurso = d3.group(U, (u) => u.curso), porAmb = d3.group(U, (u) => u.amplio);
+    for (const g of [...porCurso.values(), ...porAmb.values()]) g.sort((a, b) => orden(a) - orden(b));
+    const k = 10;
+    // Cuota de participaciones por curso (cursos completos).
+    const cuota = cursos.slice(0, 10).map((c) => {
+      const f = P.filter((r) => r.fecha_boe >= '2016-09-01' && curso(r.fecha_boe) === c), n = f.length;
+      return {c, priv: f.filter((r) => r.naturaleza === 'Privada').length / n, pub: f.filter((r) => r.naturaleza === 'Pública').length / n};
+    });
+    let actual = 1, W = 0, H = 0, B = 0, rot = false, cell = 0, colW = 0, gap = 0;
+    const medir = () => {
+      const box = svg.node().getBoundingClientRect(); W = box.width; H = box.height;
+      rot = W < 560; B = H - (rot ? 78 : 40); // ponytail: en pantallas estrechas las etiquetas de ámbito van inclinadas
+      cell = Math.max(2, Math.min((W * 0.9) / (11 * k), (B - 30) / 75));
+      colW = cell * k; gap = (W - 11 * colW) / 10;
+    };
+    const cx = (i) => i * (colW + gap);
+    const pos = (grupos, claves) => {
+      for (const [i, key] of claves.entries()) (grupos.get(key) || []).forEach((u, j) => {
+        u.x = cx(i) + (j % k) * cell; u.y = B - (Math.floor(j / k) + 1) * cell;
+      });
+    };
+    const rects = svg.append('g').selectAll('rect').data(U).join('rect').attr('width', () => cell * 0.82).attr('height', () => cell * 0.82);
+    const ejes = svg.append('g'), linea = svg.append('g');
+    const color = {
+      1: () => '#9a9a9a', 2: (u) => C[u.nivel], 3: (u) => (u.nivel === 'Grado' ? C.Grado : OFF),
+      4: (u) => (u.conj ? C.Máster : OFF), 5: (u) => C[u.nivel], 6: (u) => C[u.nivel],
+    };
+    const dibuja = (s, anim) => {
+      medir();
+      const porAmbito = s === 5;
+      if (porAmbito) pos(porAmb, ambitos); else pos(porCurso, cursos);
+      const tr = (sel) => (anim && !quieto ? sel.transition().duration(900).ease(d3.easeCubicInOut).delay((u) => (porAmbito ? ambitos.indexOf(u.amplio) : u.curso - 2016) * 25) : sel);
+      tr(rects.attr('width', cell * 0.82).attr('height', cell * 0.82))
+        .attr('x', (u) => u.x).attr('y', (u) => u.y).attr('fill', color[s]).attr('opacity', s === 6 ? 0.07 : 1);
+      const claves = porAmbito ? ambitos : cursos, grupos = porAmbito ? porAmb : porCurso;
+      ejes.selectAll('*').remove();
+      claves.forEach((key, i) => {
+        const g = grupos.get(key) || [], filas = Math.ceil(g.length / k);
+        const inclina = porAmbito && rot, lx = cx(i) + colW / 2, ly = B + (inclina ? 10 : 18);
+        ejes.append('text').attr('class', 'u-lbl').attr('x', lx).attr('y', ly).attr('text-anchor', inclina ? 'end' : 'middle').attr("transform", inclina ? `rotate(-90 ${lx} ${ly})` : null)
+          .text(porAmbito ? CORTO[key] ?? key : `${String(key).slice(2)}-${String(key + 1).slice(2)}`);
+        let v = null;
+        if (s === 1 || s === 2 || s === 5) v = g.length;
+        if (s === 6) return;
+        if (s === 3 && (key === 2016 || key === 2025)) v = g.filter((u) => u.nivel === 'Grado').length;
+        if (s === 4) v = g.filter((u) => u.conj).length || null;
+        if (v !== null) ejes.append('text').attr('class', s === 3 ? 'u-anot' : 'u-tot').attr('x', cx(i) + colW / 2).attr('text-anchor', 'middle')
+          .attr('y', s === 3 ? B - Math.ceil(v / k) * cell - 8 : B - filas * cell - 6).text(miles(v));
+      });
+      linea.selectAll('*').remove();
+      if (s === 6) {
+        const x = (c) => cx(c - 2016) + colW / 2, y = d3.scaleLinear([0.2, 0.75], [B - 20, H * 0.22]);
+        linea.append('line').attr('x1', x(2016)).attr('x2', x(2025)).attr('y1', y(0.5)).attr('y2', y(0.5)).attr('stroke', '#111').attr('stroke-dasharray', '3 4');
+        linea.append('text').attr('class', 'u-lbl').attr('x', x(2016) + 24).attr('y', y(0.5) - 5).text('50 %');
+        for (const [campo, col, nombre] of [['pub', C.Grado, 'Públicas'], ['priv', C.Máster, 'Privadas']]) {
+          const path = linea.append('path').datum(cuota).attr('fill', 'none').attr('stroke', col).attr('stroke-width', 4)
+            .attr('d', d3.line((d) => x(d.c), (d) => y(d[campo])));
+          if (!quieto) { const L = path.node().getTotalLength(); path.attr('stroke-dasharray', L).attr('stroke-dashoffset', L).transition().duration(1200).attr('stroke-dashoffset', 0); }
+          const fin = cuota[cuota.length - 1], ini = cuota[0];
+          const estrecho = W < 560;
+          linea.append('text').attr('class', 'u-anot').attr('text-anchor', estrecho ? 'end' : 'start').attr('x', x(fin.c) + (estrecho ? 0 : 8)).attr('y', y(fin[campo]) + (estrecho ? (campo === 'priv' ? -12 : 22) : 5)).attr('fill', col).text(`${nombre} ${Math.round(fin[campo] * 100)} %`);
+          linea.append('text').attr('class', 'u-tot').attr('x', x(ini.c)).attr('y', y(ini[campo]) - 10).attr('text-anchor', 'middle').text(`${Math.round(ini[campo] * 100)} %`);
+        }
+      }
+    };
+    dibuja(1, false);
+    const pasos = document.querySelectorAll('.paso');
+    const io = new IntersectionObserver((es) => {
+      for (const e of es) if (e.isIntersecting) {
+        pasos.forEach((p) => p.classList.toggle('activo', p === e.target));
+        const s = +e.target.dataset.paso; if (s !== actual) { actual = s; dibuja(s, true); }
+      }
+    }, {rootMargin: innerWidth <= 900 ? '-60% 0px -36% 0px' : '-45% 0px -45% 0px'});
+    pasos.forEach((p) => io.observe(p));
+    pasos[0].classList.add('activo');
+    let rt; const ro = new ResizeObserver(() => { clearTimeout(rt); rt = setTimeout(() => dibuja(actual, false), 150); }); ro.observe(svg.node());
+  }
+}
+</script>
+</main><footer class="autoria"><p>Análisis y diseño: <a href="/">Pablo López Gil</a> · Datos públicos del BOE y el RUCT</p></footer><script>window.addEventListener("DOMContentLoaded",()=>dash.init());</script></body></html>
