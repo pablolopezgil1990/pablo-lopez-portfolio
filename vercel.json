@@ -129,5 +129,12 @@
       "source": "/proyectos/modelo-salarios",
       "destination": "/index.html"
     }
+  ],
+  "redirects": [
+    {
+      "source": "/proyectos/observatorio-titulaciones-boe",
+      "destination": "/proyectos/observatorio-titulaciones-boe/",
+      "permanent": true
+    }
   ]
 }
